@@ -1,1291 +1,745 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="477174389" tvg-name="CCTV-4K" tvg-chno="1" group-title="4K频道",CCTV-4K超高清
-rtp://239.77.0.174:5146
-#EXTINF:-1 tvg-name="CCTV-4K" tvg-chno="2" group-title="4K频道",CCTV4K超
-rtp://239.77.0.194:5146
-#EXTINF:-1 tvg-name="CCTV-4K" tvg-chno="3" group-title="4K频道",CCTV4K超
-rtp://239.77.1.180:5146
-#EXTINF:-1 tvg-name="CCTV8K" tvg-chno="4" group-title="4K频道",CCTV8K
-rtp://239.253.43.106:5146
-#EXTINF:-1 tvg-name="CCTV-16" tvg-chno="5" group-title="4K频道",CCTV-16 4K
-rtp://239.77.0.218:5146
-#EXTINF:-1 tvg-id="869726963" tvg-name="CCTV-16" tvg-chno="6" group-title="4K频道",CCTV-16超高清
+#EXTM3U name="广东电信IPTV"
+#EXTINF:-1 tvg-name="CCTV-16" group-title="广东电信4K",CCTV-16 4K
 rtp://239.77.0.18:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="7" group-title="4K频道",广东4K超
-rtp://239.77.1.96:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="8" group-title="4K频道",广东卫视 25p 4K
-rtp://239.77.0.27:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="9" group-title="4K频道",广东卫视 4K
-rtp://239.77.1.16:5146
-#EXTINF:-1 tvg-id="805788521" tvg-name="广东卫视" tvg-chno="10" group-title="4K频道",广东卫视4k超高清
-rtp://239.77.0.66:5146
-#EXTINF:-1 tvg-id="807931401" tvg-name="广东卫视" tvg-chno="11" group-title="4K频道",广东卫视4k超高清25p
-rtp://239.77.0.65:5146
-#EXTINF:-1 tvg-name="广东4K" tvg-chno="12" group-title="4K频道",广东4K超
-rtp://239.77.0.252:5146
-#EXTINF:-1 tvg-name="广东4K" tvg-chno="13" group-title="4K频道",广东4K超
-rtp://239.77.1.237:5146
-#EXTINF:-1 tvg-id="12658" tvg-name="广东4K" tvg-chno="14" group-title="4K频道",广东4K超高清
-rtp://239.77.0.244:5146
-#EXTINF:-1 tvg-id="12657" tvg-name="广东4K" tvg-chno="15" group-title="4K频道",广东4K超高清 窄色域 30
-rtp://239.77.0.245:5146
-#EXTINF:-1 tvg-name="广东4K超" tvg-chno="16" group-title="4K频道",广东4K超
-rtp://239.77.0.246:5146
-#EXTINF:-1 tvg-name="广东4K超" tvg-chno="17" group-title="4K频道",广东4K超
-rtp://239.77.1.236:5146
-#EXTINF:-1 tvg-name="东方卫视" tvg-chno="18" group-title="4K频道",东方卫视 4K
-rtp://239.77.1.34:5146
-#EXTINF:-1 tvg-id="831926506" tvg-name="东方卫视" tvg-chno="19" group-title="4K频道",东方卫视4k超高清
-rtp://239.77.0.59:5146
-#EXTINF:-1 tvg-name="北京卫视" tvg-chno="20" group-title="4K频道",北京卫视 4K
-rtp://239.77.0.233:5146
-#EXTINF:-1 tvg-name="北京卫视" tvg-chno="21" group-title="4K频道",北京卫视 4K
-rtp://239.77.1.13:5146
-#EXTINF:-1 tvg-id="780168652" tvg-name="北京卫视" tvg-chno="22" group-title="4K频道",北京卫视4K超高清
-rtp://239.77.0.2:5146
-#EXTINF:-1 tvg-id="780169343" tvg-name="北京卫视" tvg-chno="23" group-title="4K频道",北京卫视4K超高清
-rtp://239.77.0.3:5146
-#EXTINF:-1 tvg-name="四川卫视" tvg-chno="24" group-title="4K频道",四川卫视 4K
-rtp://239.77.1.38:5146
-#EXTINF:-1 tvg-id="831926585" tvg-name="四川卫视" tvg-chno="25" group-title="4K频道",四川卫视4k超高清
-rtp://239.77.0.60:5146
-#EXTINF:-1 tvg-name="天津卫视4K" tvg-chno="26" group-title="4K频道",天津卫视4K
+#EXTINF:-1 tvg-name="CCTV-16" group-title="广东电信4K",CCTV-16 4K
+rtp://239.77.0.218:5146
+#EXTINF:-1 tvg-name="CCTV-4K" group-title="广东电信4K",CCTV4K
+rtp://239.77.0.194:5146
+#EXTINF:-1 tvg-name="CCTV-4K" group-title="广东电信4K",CCTV4K
+rtp://239.77.0.174:5146
+#EXTINF:-1 tvg-name="CCTV-4K" group-title="广东电信4K",CCTV4K
+rtp://239.77.1.180:5146
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="广东电信4K",天津卫视4K
 rtp://239.77.1.43:5146
-#EXTINF:-1 tvg-name="山东卫视" tvg-chno="27" group-title="4K频道",山东卫视 4K
-rtp://239.77.1.37:5146
-#EXTINF:-1 tvg-id="831926236" tvg-name="山东卫视" tvg-chno="28" group-title="4K频道",山东卫视4k超高清
-rtp://239.77.0.61:5146
-#EXTINF:-1 tvg-name="江苏卫视" tvg-chno="29" group-title="4K频道",江苏卫视 4K
-rtp://239.77.1.36:5146
-#EXTINF:-1 tvg-id="831926589" tvg-name="江苏卫视" tvg-chno="30" group-title="4K频道",江苏卫视4k超高清
-rtp://239.77.0.57:5146
-#EXTINF:-1 tvg-name="江西卫视4K" tvg-chno="31" group-title="4K频道",江西卫视4K
-rtp://239.77.0.71:5146
-#EXTINF:-1 tvg-name="浙江卫视" tvg-chno="32" group-title="4K频道",浙江卫视 4K
-rtp://239.77.1.32:5146
-#EXTINF:-1 tvg-id="831926510" tvg-name="浙江卫视" tvg-chno="33" group-title="4K频道",浙江卫视4k超高清
-rtp://239.77.0.58:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="34" group-title="4K频道",深圳卫视 4K
-rtp://239.77.1.191:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="35" group-title="4K频道",深圳卫视 4K
-rtp://239.77.1.194:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="36" group-title="4K频道",深圳卫视 4K
-rtp://239.77.1.24:5146
-#EXTINF:-1 tvg-name="深圳卫视 25p" tvg-chno="37" group-title="4K频道",深圳卫视 25p 4K
-rtp://239.77.1.14:5146
-#EXTINF:-1 tvg-id="805916567" tvg-name="深圳卫视4k超" tvg-chno="38" group-title="4K频道",深圳卫视4k超高清
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="广东电信4K",广东卫视4K
+rtp://239.77.0.65:5146
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="广东电信4K",广东卫视4K
+rtp://239.77.0.66:5146
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="广东电信4K",广东卫视4K
+rtp://239.77.1.96:5146
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="广东电信4K",广东卫视4K
+rtp://239.77.1.16:5146
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="广东电信4K",广东卫视4K
+rtp://239.77.0.27:5146
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="广东电信4K",深圳卫视4K
 rtp://239.77.0.67:5146
-#EXTINF:-1 tvg-name="湖南卫视" tvg-chno="39" group-title="4K频道",湖南卫视 4K
-rtp://239.77.1.30:5146
-#EXTINF:-1 tvg-id="831926233" tvg-name="湖南卫视" tvg-chno="40" group-title="4K频道",湖南卫视4k超高清
-rtp://239.77.0.56:5146
-#EXTINF:-1 tvg-name="贵州卫视4K" tvg-chno="41" group-title="4K频道",贵州卫视4K
-rtp://239.77.0.62:5146
-#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-chno="42" group-title="4K频道",辽宁卫视4K
-rtp://239.77.0.63:5146
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-chno="43" group-title="4K频道",重庆卫视4K
-rtp://239.77.0.64:5146
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-chno="44" group-title="4K频道",重庆卫视4K
-rtp://239.77.1.41:5146
-#EXTINF:-1 tvg-name="南国都市" tvg-chno="45" group-title="4K频道",南国都市4K
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="广东电信4K",深圳卫视4K
+rtp://239.77.1.14:5146
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="广东电信4K",深圳卫视4K
+rtp://239.77.1.24:5146
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="广东电信4K",深圳卫视4K
+rtp://239.77.1.191:5146
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="广东电信4K",深圳卫视4K
+rtp://239.77.1.194:5146
+#EXTINF:-1 tvg-name="南国都市4K"group-title="广东电信4K",南国都市4K
 rtp://239.253.43.99:5146
-#EXTINF:-1 tvg-name="4K精选" tvg-chno="46" group-title="4K频道",4K精选
-rtp://239.77.0.249:5146
-#EXTINF:-1 tvg-name="爱上4K" tvg-chno="47" group-title="4K频道",爱上4K
-rtp://239.253.43.219:5146
-#EXTINF:-1 tvg-id="113689812" tvg-name="精选4k频道3" tvg-chno="48" group-title="4K频道",精选4k频道3
-rtp://239.77.0.153:5146
-#EXTINF:-1 tvg-id="10000145" tvg-name="CCTV-1" tvg-chno="49" group-title="高清频道",CCTV -1综合高清
-rtp://239.77.0.86:5146
-#EXTINF:-1 tvg-id="8766" tvg-name="CCTV-1" tvg-chno="50" group-title="高清频道",CCTV-1超清
-rtp://239.77.0.129:5146
-#EXTINF:-1 tvg-name="CCTV-1" tvg-chno="51" group-title="高清频道",CCTV-1高清
-rtp://239.77.1.144:5146
-#EXTINF:-1 tvg-name="CCTV-1" tvg-chno="52" group-title="高清频道",CCTV-1高清
-rtp://239.77.1.17:5146
-#EXTINF:-1 tvg-id="641196807" tvg-name="CCTV-1" tvg-chno="53" group-title="高清频道",CCTV-1高清4M
-rtp://239.77.0.119:5146
-#EXTINF:-1 tvg-id="10000126" tvg-name="CCTV-2" tvg-chno="54" group-title="高清频道",CCTV -2财经高清
-rtp://239.77.0.137:5146
-#EXTINF:-1 tvg-name="CCTV-2" tvg-chno="55" group-title="高清频道",CCTV-2高清
-rtp://239.253.43.17:5146
-#EXTINF:-1 tvg-name="CCTV-2" tvg-chno="56" group-title="高清频道",CCTV-2高清
-rtp://239.77.1.158:5146
-#EXTINF:-1 tvg-name="CCTV-3" tvg-chno="57" group-title="高清频道",CCTV-3超清
-rtp://239.77.0.175:5146
-#EXTINF:-1 tvg-id="143526676" tvg-name="CCTV-3" tvg-chno="58" group-title="高清频道",CCTV-3高清
-rtp://239.77.0.169:5146
-#EXTINF:-1 tvg-id="10001121" tvg-name="CCTV-4" tvg-chno="59" group-title="高清频道",CCTV-4高清
-rtp://239.77.0.78:5146
-#EXTINF:-1 tvg-name="CCTV-4" tvg-chno="60" group-title="高清频道",CCTV-4高清
-rtp://239.77.1.163:5146
-#EXTINF:-1 tvg-name="CCTV-4" tvg-chno="61" group-title="高清频道",CCTV-4高清
-rtp://239.77.1.166:5146
-#EXTINF:-1 tvg-id="594151337" tvg-name="CCTV4中文国际欧洲" tvg-chno="62" group-title="高清频道",CCTV4中文国际欧洲高清
-rtp://239.253.43.120:5146
-#EXTINF:-1 tvg-id="594151333" tvg-name="CCTV4中文国际美洲" tvg-chno="63" group-title="高清频道",CCTV4中文国际美洲高清
-rtp://239.253.43.121:5146
-#EXTINF:-1 tvg-id="143526202" tvg-name="CCTV-5" tvg-chno="64" group-title="高清频道",CCTV-5超清
-rtp://239.77.0.177:5146
-#EXTINF:-1 tvg-id="143526200" tvg-name="CCTV-5" tvg-chno="65" group-title="高清频道",CCTV-5高清
-rtp://239.77.0.170:5146
-#EXTINF:-1 tvg-name="CCTV-5+" tvg-chno="66" group-title="高清频道",CCTV-5+高清
-rtp://239.77.1.31:5146
-#EXTINF:-1 tvg-id="6143" tvg-name="CCTV5+" tvg-chno="67" group-title="高清频道",CCTV5＋体育高清-测试
-rtp://239.77.0.87:5146
-#EXTINF:-1 tvg-name="CCTV-6" tvg-chno="68" group-title="高清频道",CCTV-6超清
-rtp://239.77.0.178:5146
-#EXTINF:-1 tvg-id="143526615" tvg-name="CCTV-6" tvg-chno="69" group-title="高清频道",CCTV-6高清
-rtp://239.77.0.171:5146
-#EXTINF:-1 tvg-id="10000125" tvg-name="CCTV-7" tvg-chno="70" group-title="高清频道",CCTV -7军事农业高清
-rtp://239.77.0.138:5146
-#EXTINF:-1 tvg-name="CCTV-7" tvg-chno="71" group-title="高清频道",CCTV-7高清
-rtp://239.77.1.159:5146
-#EXTINF:-1 tvg-name="CCTV-7" tvg-chno="72" group-title="高清频道",CCTV-7高清
-rtp://239.77.1.167:5146
-#EXTINF:-1 tvg-name="CCTV-8" tvg-chno="73" group-title="高清频道",CCTV-8超清
-rtp://239.77.0.181:5146
-#EXTINF:-1 tvg-id="143526317" tvg-name="CCTV-8" tvg-chno="74" group-title="高清频道",CCTV-8高清
-rtp://239.77.0.172:5146
-#EXTINF:-1 tvg-name="CCTV-9" tvg-chno="75" group-title="高清频道",CCTV-9高清
-rtp://239.77.1.160:5146
-#EXTINF:-1 tvg-name="CCTV-9" tvg-chno="76" group-title="高清频道",CCTV-9高清
-rtp://239.77.1.168:5146
-#EXTINF:-1 tvg-id="8919" tvg-name="CCTV-9" tvg-chno="77" group-title="高清频道",CCTV-9高清测试
-rtp://239.77.0.135:5146
-#EXTINF:-1 tvg-id="10000124" tvg-name="CCTV-10" tvg-chno="78" group-title="高清频道",CCTV-10科教高清
-rtp://239.77.0.134:5146
-#EXTINF:-1 tvg-name="CCTV-10" tvg-chno="79" group-title="高清频道",CCTV-10高清
-rtp://239.77.1.113:5146
-#EXTINF:-1 tvg-name="CCTV-10" tvg-chno="80" group-title="高清频道",CCTV-10高清
-rtp://239.77.1.169:5146
-#EXTINF:-1 tvg-name="CCTV-11" tvg-chno="81" group-title="高清频道",CCTV-11高清
-rtp://239.77.1.108:5146
-#EXTINF:-1 tvg-id="10001241" tvg-name="CCTV-11" tvg-chno="82" group-title="高清频道",CCTV-11高清
-rtp://239.77.1.238:5146
-#EXTINF:-1 tvg-name="CCTV-12" tvg-chno="83" group-title="高清频道",CCTV-12高清
-rtp://239.77.1.109:5146
-#EXTINF:-1 tvg-name="CCTV-12" tvg-chno="84" group-title="高清频道",CCTV-12高清
-rtp://239.77.1.170:5146
-#EXTINF:-1 tvg-name="CCTV-12" tvg-chno="85" group-title="高清频道",CCTV-12高清
-rtp://239.77.1.190:5146
-#EXTINF:-1 tvg-id="8920" tvg-name="CCTV-12" tvg-chno="86" group-title="高清频道",CCTV-12高清测试
-rtp://239.77.0.136:5146
-#EXTINF:-1 tvg-name="CCTV-13" tvg-chno="87" group-title="高清频道",CCTV-13高清
-rtp://239.253.43.196:5146
-#EXTINF:-1 tvg-id="10001823" tvg-name="CCTV-13" tvg-chno="88" group-title="高清频道",CCTV-13高清
-rtp://239.77.0.188:5146
-#EXTINF:-1 tvg-name="CCTV-14" tvg-chno="89" group-title="高清频道",CCTV-14高清
-rtp://239.77.1.161:5146
-#EXTINF:-1 tvg-name="CCTV-14" tvg-chno="90" group-title="高清频道",CCTV-14高清
-rtp://239.77.1.171:5146
-#EXTINF:-1 tvg-id="8917" tvg-name="CCTV-14" tvg-chno="91" group-title="高清频道",CCTV-14高清测试
-rtp://239.77.0.133:5146
-#EXTINF:-1 tvg-name="CCTV-15" tvg-chno="92" group-title="高清频道",CCTV-15高清
-rtp://239.77.1.120:5146
-#EXTINF:-1 tvg-id="10001242" tvg-name="CCTV-15" tvg-chno="93" group-title="高清频道",CCTV-15高清
-rtp://239.77.1.239:5146
-#EXTINF:-1 tvg-name="CCTV-16" tvg-chno="94" group-title="高清频道",CCTV-16高清
-rtp://239.77.0.165:5146
-#EXTINF:-1 tvg-id="10001122" tvg-name="CCTV-17" tvg-chno="95" group-title="高清频道",CCTV-17农业高清
-rtp://239.77.0.198:5146
-#EXTINF:-1 tvg-name="CCTV-17" tvg-chno="96" group-title="高清频道",CCTV-17高清
-rtp://239.77.1.121:5146
-#EXTINF:-1 tvg-id="381195955" tvg-name="CGTN" tvg-chno="97" group-title="高清频道",CGTN英语高清
-rtp://239.77.0.199:5146
-#EXTINF:-1 tvg-id="388096895" tvg-name="CGTN俄语" tvg-chno="98" group-title="高清频道",CGTN俄语高清
-rtp://239.253.43.201:5146
-#EXTINF:-1 tvg-id="388097125" tvg-name="CGTN法语" tvg-chno="99" group-title="高清频道",CGTN法语高清
-rtp://239.77.0.228:5146
-#EXTINF:-1 tvg-id="594590903" tvg-name="CGTN英文记录" tvg-chno="100" group-title="高清频道",CGTN英文记录高清
-rtp://239.253.43.122:5146
-#EXTINF:-1 tvg-id="388096679" tvg-name="CGTN西班牙语" tvg-chno="101" group-title="高清频道",CGTN西班牙语高清
-rtp://239.77.0.221:5146
-#EXTINF:-1 tvg-id="388099934" tvg-name="CGTN阿拉伯语" tvg-chno="102" group-title="高清频道",CGTN阿拉伯语高清
-rtp://239.253.43.200:5146
-#EXTINF:-1 tvg-id="10001592" tvg-name="世界地理" tvg-chno="103" group-title="高清频道",世界地理高清
-rtp://239.253.43.24:5146
-#EXTINF:-1 tvg-name="世界地理" tvg-chno="104" group-title="高清频道",世界地理高清
-rtp://239.253.43.7:5146
-#EXTINF:-1 tvg-id="10001581" tvg-name="兵器科技" tvg-chno="105" group-title="高清频道",兵器科技高清
-rtp://239.253.43.18:5146
-#EXTINF:-1 tvg-name="兵器科技" tvg-chno="106" group-title="高清频道",兵器科技高清
-rtp://239.253.43.9:5146
-#EXTINF:-1 tvg-id="710573141" tvg-name="卫生健康" tvg-chno="107" group-title="高清频道",卫生健康高清
-rtp://239.77.0.212:5146
-#EXTINF:-1 tvg-name="央视台球" tvg-chno="108" group-title="高清频道",央视台球高清
-rtp://239.253.43.11:5146
-#EXTINF:-1 tvg-id="10001591" tvg-name="央视台球" tvg-chno="109" group-title="高清频道",央视台球高清
-rtp://239.253.43.21:5146
-#EXTINF:-1 tvg-name="央视文化精品" tvg-chno="110" group-title="高清频道",央视文化精品高清
-rtp://239.253.43.13:5146
-#EXTINF:-1 tvg-id="10001585" tvg-name="央视精品" tvg-chno="111" group-title="高清频道",央视精品高清
-rtp://239.253.43.27:5146
-#EXTINF:-1 tvg-id="10001590" tvg-name="女性时尚" tvg-chno="112" group-title="高清频道",女性时尚高清
-rtp://239.253.43.23:5146
-#EXTINF:-1 tvg-name="女性时尚" tvg-chno="113" group-title="高清频道",女性时尚高清
-rtp://239.253.43.8:5146
-#EXTINF:-1 tvg-id="10001589" tvg-name="怀旧剧场" tvg-chno="114" group-title="高清频道",怀旧剧场高清
-rtp://239.253.43.25:5146
-#EXTINF:-1 tvg-name="怀旧剧场" tvg-chno="115" group-title="高清频道",怀旧剧场高清
-rtp://239.253.43.5:5146
-#EXTINF:-1 tvg-name="电视指南" tvg-chno="116" group-title="高清频道",电视指南高清
-rtp://239.253.43.10:5146
-#EXTINF:-1 tvg-id="10001582" tvg-name="电视指南" tvg-chno="117" group-title="高清频道",电视指南高清
-rtp://239.253.43.19:5146
-#EXTINF:-1 tvg-name="第一剧场" tvg-chno="118" group-title="高清频道",第一剧场高清
-rtp://239.253.43.15:5146
-#EXTINF:-1 tvg-id="10001584" tvg-name="第一剧场" tvg-chno="119" group-title="高清频道",第一剧场高清
-rtp://239.253.43.28:5146
-#EXTINF:-1 tvg-name="风云剧场" tvg-chno="120" group-title="高清频道",风云剧场高清
-rtp://239.253.43.16:5146
-#EXTINF:-1 tvg-id="10001588" tvg-name="风云剧场" tvg-chno="121" group-title="高清频道",风云剧场高清
-rtp://239.253.43.26:5146
-#EXTINF:-1 tvg-name="风云足球" tvg-chno="122" group-title="高清频道",风云足球高清
-rtp://239.253.43.14:5146
-#EXTINF:-1 tvg-id="10001587" tvg-name="风云足球" tvg-chno="123" group-title="高清频道",风云足球高清
-rtp://239.253.43.20:5146
-#EXTINF:-1 tvg-id="10001601" tvg-name="风云音乐" tvg-chno="124" group-title="高清频道",风云音乐高清
-rtp://239.253.43.29:5146
-#EXTINF:-1 tvg-name="风云音乐" tvg-chno="125" group-title="高清频道",风云音乐高清
-rtp://239.253.43.6:5146
-#EXTINF:-1 tvg-name="高尔夫网球" tvg-chno="126" group-title="高清频道",高尔夫网球高清
-rtp://239.253.43.12:5146
-#EXTINF:-1 tvg-id="10001586" tvg-name="高尔夫网球" tvg-chno="127" group-title="高清频道",高尔夫网球高清
-rtp://239.253.43.22:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="128" group-title="高清频道",广东卫视超清
-rtp://239.77.0.166:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="129" group-title="高清频道",广东卫视高清
-rtp://239.77.0.4:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="130" group-title="高清频道",广东卫视高清
-rtp://239.77.1.152:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="131" group-title="高清频道",广东卫视高清
-rtp://239.77.1.19:5146
-#EXTINF:-1 tvg-name="广东珠江" tvg-chno="132" group-title="高清频道",广东珠江超清
-rtp://239.77.0.114:5146
-#EXTINF:-1 tvg-id="9537" tvg-name="广东体育" tvg-chno="133" group-title="高清频道",广东体育超清
-rtp://239.77.0.168:5146
-#EXTINF:-1 tvg-name="经济科教" tvg-chno="134" group-title="高清频道",经济科教超清
-rtp://239.77.0.167:5146
-#EXTINF:-1 tvg-name="东南卫视" tvg-chno="135" group-title="高清频道",东南卫视高清
-rtp://239.77.1.104:5146
-#EXTINF:-1 tvg-name="东方卫视" tvg-chno="136" group-title="高清频道",东方卫视高清
-rtp://239.77.0.5:5146
-#EXTINF:-1 tvg-name="东方卫视" tvg-chno="137" group-title="高清频道",东方卫视高清
-rtp://239.77.1.156:5146
-#EXTINF:-1 tvg-name="东方卫视" tvg-chno="138" group-title="高清频道",东方卫视高清
-rtp://239.77.1.218:5146
-#EXTINF:-1 tvg-name="云南卫视" tvg-chno="139" group-title="高清频道",云南卫视高清
-rtp://239.253.43.37:5146
-#EXTINF:-1 tvg-name="兵团卫视" tvg-chno="140" group-title="高清频道",兵团卫视高清
-rtp://239.77.1.29:5146
-#EXTINF:-1 tvg-id="869726928" tvg-name="内蒙古卫视" tvg-chno="141" group-title="高清频道",内蒙古卫视高清
-rtp://239.77.0.16:5146
-#EXTINF:-1 tvg-name="北京卫视" tvg-chno="142" group-title="高清频道",北京卫视高清
-rtp://239.77.0.232:5146
-#EXTINF:-1 tvg-name="北京卫视" tvg-chno="143" group-title="高清频道",北京卫视高清
-rtp://239.77.1.151:5146
-#EXTINF:-1 tvg-name="北京卫视" tvg-chno="144" group-title="高清频道",北京卫视高清
-rtp://239.77.1.4:5146
-#EXTINF:-1 tvg-name="吉林卫视" tvg-chno="145" group-title="高清频道",吉林卫视高清
-rtp://239.77.1.111:5146
-#EXTINF:-1 tvg-name="四川卫视" tvg-chno="146" group-title="高清频道",四川卫视超清
-rtp://239.77.0.163:5146
-#EXTINF:-1 tvg-name="四川卫视" tvg-chno="147" group-title="高清频道",四川卫视高清
-rtp://239.77.0.11:5146
-#EXTINF:-1 tvg-name="四川卫视" tvg-chno="148" group-title="高清频道",四川卫视高清
-rtp://239.77.1.215:5146
-#EXTINF:-1 tvg-name="天津卫视" tvg-chno="149" group-title="高清频道",天津卫视超清
-rtp://239.77.0.131:5146
-#EXTINF:-1 tvg-name="天津卫视" tvg-chno="150" group-title="高清频道",天津卫视高清
-rtp://239.77.1.141:5146
-#EXTINF:-1 tvg-name="天津卫视" tvg-chno="151" group-title="高清频道",天津卫视高清
-rtp://239.77.1.182:5146
-#EXTINF:-1 tvg-id="952533577" tvg-name="天津卫视高清测试" tvg-chno="152" group-title="高清频道",天津卫视高清测试
+#EXTINF:-1 tvg-name="广东4K" group-title="广东电信4K",广东4K
+rtp://239.77.0.244:5146
+#EXTINF:-1 tvg-name="广东4K" group-title="广东电信4K",广东4K
+rtp://239.77.0.245:5146
+#EXTINF:-1 tvg-name="广东4K" group-title="广东电信4K",广东4K
+rtp://239.77.0.252:5146
+#EXTINF:-1 tvg-name="广东4K" group-title="广东电信4K",广东4K
+rtp://239.77.1.237:5146
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="广东电信4K",贵州卫视4K
+rtp://239.77.0.62:5146
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="广东电信4K",辽宁卫视4K
+rtp://239.77.0.63:5146
+#EXTINF:-1 tvg-name="重庆卫视4K" group-title="广东电信4K",重庆卫视4K
+rtp://239.77.0.64:5146
+#EXTINF:-1 tvg-name="重庆卫视4K" group-title="广东电信4K",重庆卫视4K
+rtp://239.77.1.41:5146
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="广东电信4K",江西卫视4K
+rtp://239.77.0.71:5146
+#EXTINF:-1 tvg-name="天津卫视4K" group-title="广东电信4K",天津卫视4K
 rtp://239.77.0.72:5146
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-chno="153" group-title="高清频道",宁夏卫视高清
-rtp://239.77.1.246:5146
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-chno="154" group-title="高清频道",宁夏卫视高清
-rtp://239.77.1.28:5146
-#EXTINF:-1 tvg-name="安徽卫视" tvg-chno="155" group-title="高清频道",安徽卫视高清
-rtp://239.77.1.157:5146
-#EXTINF:-1 tvg-name="安徽卫视" tvg-chno="156" group-title="高清频道",安徽卫视高清
-rtp://239.77.1.92:5146
-#EXTINF:-1 tvg-name="山东卫视" tvg-chno="157" group-title="高清频道",山东卫视超清
-rtp://239.77.0.132:5146
-#EXTINF:-1 tvg-name="山东卫视" tvg-chno="158" group-title="高清频道",山东卫视高清
-rtp://239.77.0.8:5146
-#EXTINF:-1 tvg-name="山东卫视" tvg-chno="159" group-title="高清频道",山东卫视高清
-rtp://239.77.1.142:5146
-#EXTINF:-1 tvg-name="山东卫视" tvg-chno="160" group-title="高清频道",山东卫视高清
-rtp://239.77.1.153:5146
-#EXTINF:-1 tvg-name="广西卫视" tvg-chno="161" group-title="高清频道",广西卫视高清
-rtp://239.253.43.36:5146
-#EXTINF:-1 tvg-name="新疆卫视" tvg-chno="162" group-title="高清频道",新疆卫视高清
-rtp://239.253.43.202:5146
-#EXTINF:-1 tvg-name="新疆卫视" tvg-chno="163" group-title="高清频道",新疆卫视高清
-rtp://239.77.1.25:5146
-#EXTINF:-1 tvg-name="江苏卫视" tvg-chno="164" group-title="高清频道",江苏卫视超清
-rtp://239.77.0.126:5146
-#EXTINF:-1 tvg-name="江苏卫视" tvg-chno="165" group-title="高清频道",江苏卫视高清
-rtp://239.77.0.7:5146
-#EXTINF:-1 tvg-name="江苏卫视" tvg-chno="166" group-title="高清频道",江苏卫视高清
-rtp://239.77.1.149:5146
-#EXTINF:-1 tvg-name="江苏卫视" tvg-chno="167" group-title="高清频道",江苏卫视高清
-rtp://239.77.1.18:5146
-#EXTINF:-1 tvg-name="江西卫视" tvg-chno="168" group-title="高清频道",江西卫视高清
-rtp://239.77.1.219:5146
-#EXTINF:-1 tvg-name="河北卫视" tvg-chno="169" group-title="高清频道",河北卫视高清
-rtp://239.77.1.214:5146
-#EXTINF:-1 tvg-name="河南卫视" tvg-chno="170" group-title="高清频道",河南卫视高清
-rtp://239.77.1.229:5146
-#EXTINF:-1 tvg-name="浙江卫视" tvg-chno="171" group-title="高清频道",浙江卫视超清
-rtp://239.77.0.125:5146
-#EXTINF:-1 tvg-name="浙江卫视" tvg-chno="172" group-title="高清频道",浙江卫视高清
-rtp://239.77.0.12:5146
-#EXTINF:-1 tvg-name="浙江卫视" tvg-chno="173" group-title="高清频道",浙江卫视高清
-rtp://239.77.1.150:5146
-#EXTINF:-1 tvg-name="浙江卫视" tvg-chno="174" group-title="高清频道",浙江卫视高清
-rtp://239.77.1.33:5146
-#EXTINF:-1 tvg-name="海南卫视" tvg-chno="175" group-title="高清频道",海南卫视高清
-rtp://239.253.43.35:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="176" group-title="高清频道",深圳卫视超清
-rtp://239.77.0.130:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="177" group-title="高清频道",深圳卫视高清
-rtp://239.77.0.9:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="178" group-title="高清频道",深圳卫视高清
-rtp://239.77.1.107:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="179" group-title="高清频道",深圳卫视高清
-rtp://239.77.1.148:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="180" group-title="高清频道",深圳卫视高清
-rtp://239.77.1.189:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="181" group-title="高清频道",深圳卫视高清
-rtp://239.77.1.3:5146
-#EXTINF:-1 tvg-name="湖北卫视" tvg-chno="182" group-title="高清频道",湖北卫视超清
-rtp://239.77.0.128:5146
-#EXTINF:-1 tvg-name="湖北卫视" tvg-chno="183" group-title="高清频道",湖北卫视高清
-rtp://239.77.1.174:5146
-#EXTINF:-1 tvg-name="湖北卫视" tvg-chno="184" group-title="高清频道",湖北卫视高清
-rtp://239.77.1.93:5146
-#EXTINF:-1 tvg-name="湖南卫视" tvg-chno="185" group-title="高清频道",湖南卫视超清
-rtp://239.77.0.127:5146
-#EXTINF:-1 tvg-name="湖南卫视" tvg-chno="186" group-title="高清频道",湖南卫视高清
-rtp://239.77.0.6:5146
-#EXTINF:-1 tvg-name="湖南卫视" tvg-chno="187" group-title="高清频道",湖南卫视高清
-rtp://239.77.1.129:5146
-#EXTINF:-1 tvg-name="湖南卫视" tvg-chno="188" group-title="高清频道",湖南卫视高清
-rtp://239.77.1.5:5146
-#EXTINF:-1 tvg-name="西藏卫视" tvg-chno="189" group-title="高清频道",西藏卫视高清
-rtp://239.77.1.26:5146
-#EXTINF:-1 tvg-name="贵州卫视" tvg-chno="190" group-title="高清频道",贵州卫视高清
-rtp://239.77.1.221:5146
-#EXTINF:-1 tvg-name="辽宁卫视" tvg-chno="191" group-title="高清频道",辽宁卫视超清
-rtp://239.77.0.161:5146
-#EXTINF:-1 tvg-name="辽宁卫视" tvg-chno="192" group-title="高清频道",辽宁卫视高清
-rtp://239.77.1.103:5146
-#EXTINF:-1 tvg-name="重庆卫视" tvg-chno="193" group-title="高清频道",重庆卫视高清
-rtp://239.77.1.162:5146
-#EXTINF:-1 tvg-id="869726010" tvg-name="陕西卫视" tvg-chno="194" group-title="高清频道",陕西卫视高清
-rtp://239.77.0.13:5146
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-chno="195" group-title="高清频道",黑龙江卫视超清
-rtp://239.77.0.124:5146
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-chno="196" group-title="高清频道",黑龙江卫视高清
-rtp://239.77.1.179:5146
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-chno="197" group-title="高清频道",黑龙江卫视高清
-rtp://239.77.1.6:5146
-#EXTINF:-1 tvg-name="HZTV-1" tvg-chno="198" group-title="高清频道",HZTV-1高清
-rtp://239.77.1.232:5146
-#EXTINF:-1 tvg-name="HZTV-2" tvg-chno="199" group-title="高清频道",HZTV-2高清
-rtp://239.77.1.233:5146
-#EXTINF:-1 tvg-name="东莞新闻综合" tvg-chno="200" group-title="高清频道",东莞新闻综合高清
-rtp://239.253.43.104:5146
-#EXTINF:-1 tvg-name="东莞生活资讯" tvg-chno="201" group-title="高清频道",东莞生活资讯高清
-rtp://239.253.43.105:5146
-#EXTINF:-1 tvg-name="中山综合" tvg-chno="202" group-title="高清频道",中山综合高清
-rtp://239.253.43.62:5146
-#EXTINF:-1 tvg-name="云浮文旅" tvg-chno="203" group-title="高清频道",云浮文旅高清
-rtp://239.77.0.254:5146
-#EXTINF:-1 tvg-name="云浮综合" tvg-chno="204" group-title="高清频道",云浮综合高清
-rtp://239.77.0.253:5146
-#EXTINF:-1 tvg-name="佛山公共" tvg-chno="205" group-title="高清频道",佛山公共高清
-rtp://239.253.43.53:5146
-#EXTINF:-1 tvg-name="佛山南海" tvg-chno="206" group-title="高清频道",佛山南海高清
-rtp://239.253.43.54:5146
-#EXTINF:-1 tvg-name="佛山综合" tvg-chno="207" group-title="高清频道",佛山综合高清
-rtp://239.253.43.57:5146
-#EXTINF:-1 tvg-name="佛山顺德" tvg-chno="208" group-title="高清频道",佛山顺德高清
-rtp://239.253.43.55:5146
-#EXTINF:-1 tvg-name="客家生活" tvg-chno="209" group-title="高清频道",客家生活高清
-rtp://239.253.43.124:5146
-#EXTINF:-1 tvg-name="广州新闻" tvg-chno="210" group-title="高清频道",广州新闻高清
-rtp://239.253.43.72:5146
-#EXTINF:-1 tvg-name="广州综合" tvg-chno="211" group-title="高清频道",广州综合高清
-rtp://239.253.43.71:5146
-#EXTINF:-1 tvg-name="揭阳生活" tvg-chno="212" group-title="高清频道",揭阳生活高清
-rtp://239.77.0.251:5146
-#EXTINF:-1 tvg-name="揭阳综合" tvg-chno="213" group-title="高清频道",揭阳综合高清
-rtp://239.77.0.229:5146
-#EXTINF:-1 tvg-name="梅州综合" tvg-chno="214" group-title="高清频道",梅州综合高清
-rtp://239.253.43.123:5146
-#EXTINF:-1 tvg-name="汕头经济生活" tvg-chno="215" group-title="高清频道",汕头经济生活高清
-rtp://239.253.43.46:5146
-#EXTINF:-1 tvg-name="汕头综合" tvg-chno="216" group-title="高清频道",汕头综合高清
-rtp://239.253.43.45:5146
-#EXTINF:-1 tvg-name="汕尾文化生活" tvg-chno="217" group-title="高清频道",汕尾文化生活高清
-rtp://239.77.0.187:5146
-#EXTINF:-1 tvg-name="汕尾新闻综合" tvg-chno="218" group-title="高清频道",汕尾新闻综合高清
-rtp://239.77.0.25:5146
-#EXTINF:-1 tvg-name="江门综合" tvg-chno="219" group-title="高清频道",江门综合高清
-rtp://239.77.0.201:5146
-#EXTINF:-1 tvg-name="河源公共" tvg-chno="220" group-title="高清频道",河源公共高清
-rtp://239.253.43.214:5146
-#EXTINF:-1 tvg-name="河源综合" tvg-chno="221" group-title="高清频道",河源综合高清
-rtp://239.253.43.213:5146
-#EXTINF:-1 tvg-name="深圳体育健康" tvg-chno="222" group-title="高清频道",深圳体育健康高清
-rtp://239.77.1.128:5146
-#EXTINF:-1 tvg-name="深圳体育健康" tvg-chno="223" group-title="高清频道",深圳体育健康高清
-rtp://239.77.1.140:5146
-#EXTINF:-1 tvg-name="深圳宜和购物" tvg-chno="224" group-title="高清频道",深圳宜和购物高清
-rtp://239.77.1.87:5146
-#EXTINF:-1 tvg-name="深圳少儿频道" tvg-chno="225" group-title="高清频道",深圳少儿频道高清
-rtp://239.77.1.244:5146
-#EXTINF:-1 tvg-name="深圳电视剧频道" tvg-chno="226" group-title="高清频道",深圳电视剧频道高清
-rtp://239.77.1.125:5146
-#EXTINF:-1 tvg-name="深圳电视剧频道" tvg-chno="227" group-title="高清频道",深圳电视剧频道高清
-rtp://239.77.1.177:5146
-#EXTINF:-1 tvg-name="深圳财经生活" tvg-chno="228" group-title="高清频道",深圳财经生活高清
-rtp://239.77.1.242:5146
-#EXTINF:-1 tvg-name="深圳都市频道" tvg-chno="229" group-title="高清频道",深圳都市频道高清
-rtp://239.77.1.124:5146
-#EXTINF:-1 tvg-name="深圳都市频道" tvg-chno="230" group-title="高清频道",深圳都市频道高清
-rtp://239.77.1.176:5146
-#EXTINF:-1 tvg-name="深圳龙岗频道" tvg-chno="231" group-title="高清频道",深圳龙岗频道高清
-rtp://239.77.1.223:5146
-#EXTINF:-1 tvg-name="清远新闻综合" tvg-chno="232" group-title="高清频道",清远新闻综合高清
-rtp://239.253.43.33:5146
-#EXTINF:-1 tvg-name="湛江公共" tvg-chno="233" group-title="高清频道",湛江公共高清
-rtp://239.77.0.140:5146
-#EXTINF:-1 tvg-name="湛江新闻综合" tvg-chno="234" group-title="高清频道",湛江新闻综合高清
-rtp://239.77.0.141:5146
-#EXTINF:-1 tvg-name="潮州民生" tvg-chno="235" group-title="高清频道",潮州民生高清
-rtp://239.253.43.75:5146
-#EXTINF:-1 tvg-name="潮州综合" tvg-chno="236" group-title="高清频道",潮州综合高清
-rtp://239.253.43.70:5146
-#EXTINF:-1 tvg-name="珠海" tvg-chno="237" group-title="高清频道",珠海高清
-rtp://239.77.0.155:5146
-#EXTINF:-1 tvg-name="肇庆生活服务" tvg-chno="238" group-title="高清频道",肇庆生活服务高清
-rtp://239.253.43.2:5146
-#EXTINF:-1 tvg-name="肇庆综合" tvg-chno="239" group-title="高清频道",肇庆综合高清
-rtp://239.253.43.1:5146
-#EXTINF:-1 tvg-name="茂名公共" tvg-chno="240" group-title="高清频道",茂名公共高清
-rtp://239.77.0.207:5146
-#EXTINF:-1 tvg-id="340661895" tvg-name="茂名综合" tvg-chno="241" group-title="高清频道",茂名综合高清
-rtp://239.77.0.206:5146
-#EXTINF:-1 tvg-name="阳江-1" tvg-chno="242" group-title="高清频道",阳江-1高清
-rtp://239.253.43.82:5146
-#EXTINF:-1 tvg-name="阳江-2" tvg-chno="243" group-title="高清频道",阳江-2高清
-rtp://239.253.43.83:5146
-#EXTINF:-1 tvg-name="韶关新闻综合" tvg-chno="244" group-title="高清频道",韶关新闻综合高清
-rtp://239.77.0.117:5146
-#EXTINF:-1 tvg-name="香山文化" tvg-chno="245" group-title="高清频道",香山文化高清
-rtp://239.253.43.63:5146
-#EXTINF:-1 tvg-name="CETV-1" tvg-chno="246" group-title="高清频道",CETV-1高清
-rtp://239.77.1.222:5146
-#EXTINF:-1 tvg-name="CETV-4" tvg-chno="247" group-title="高清频道",CETV-4高清
-rtp://239.253.43.40:5146
-#EXTINF:-1 tvg-name="IPTV1" tvg-chno="248" group-title="高清频道",IPTV1高清
-rtp://239.77.1.7:5146
-#EXTINF:-1 tvg-name="IPTV2" tvg-chno="249" group-title="高清频道",IPTV2高清
-rtp://239.77.1.8:5146
-#EXTINF:-1 tvg-name="IPTV3" tvg-chno="250" group-title="高清频道",IPTV3高清
-rtp://239.77.1.9:5146
-#EXTINF:-1 tvg-name="IPTV4" tvg-chno="251" group-title="高清频道",IPTV4高清
-rtp://239.77.1.10:5146
-#EXTINF:-1 tvg-id="10617" tvg-name="IPTV爱体育" tvg-chno="252" group-title="高清频道",爱体育高清
-rtp://239.77.0.176:5146
-#EXTINF:-1 tvg-name="IPTV爱体育" tvg-chno="253" group-title="高清频道",爱体育高清
-rtp://239.77.1.116:5146
-#EXTINF:-1 tvg-name="IPTV爱电影" tvg-chno="254" group-title="高清频道",爱电影高清
-rtp://239.77.1.138:5146
-#EXTINF:-1 tvg-name="中国天气" tvg-chno="255" group-title="高清频道",中国天气高清
-rtp://239.77.1.2:5146
-#EXTINF:-1 tvg-id="381196674" tvg-name="早期教育" tvg-chno="256" group-title="高清频道",早期教育高清
-rtp://239.77.0.180:5146
-#EXTINF:-1 tvg-name="早期教育" tvg-chno="257" group-title="高清频道",早期教育高清
-rtp://239.77.1.114:5146
-#EXTINF:-1 tvg-name="早期教育" tvg-chno="258" group-title="高清频道",早期教育高清
-rtp://239.77.1.122:5146
-#EXTINF:-1 tvg-name="睛彩" tvg-chno="259" group-title="高清频道",睛彩广场舞高清
-rtp://239.77.1.23:5146
-#EXTINF:-1 tvg-name="睛彩" tvg-chno="260" group-title="高清频道",睛彩竞技高清
-rtp://239.77.1.20:5146
-#EXTINF:-1 tvg-name="睛彩" tvg-chno="261" group-title="高清频道",睛彩篮球高清
-rtp://239.77.1.21:5146
-#EXTINF:-1 tvg-name="睛彩" tvg-chno="262" group-title="高清频道",睛彩青少高清
-rtp://239.77.1.22:5146
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-chno="263" group-title="高清频道",金鹰纪实超清测试
-rtp://239.77.0.162:5146
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-chno="264" group-title="高清频道",金鹰纪实高清
-rtp://239.77.1.217:5146
-#EXTINF:-1 tvg-id="10258" tvg-name="金鹰纪实" tvg-chno="265" group-title="高清频道",金鹰纪实高清测试
-rtp://239.77.0.160:5146
-#EXTINF:-1 tvg-id="6718" tvg-name="CCTV-1" tvg-chno="266",CCTV-1综合
-rtp://239.77.0.30:5146
-#EXTINF:-1 tvg-name="CCTV1" tvg-chno="267",CCTV1
-rtp://239.77.0.241:5146
-#EXTINF:-1 tvg-id="631542865" tvg-name="CCTV1" tvg-chno="268",CCTV1-1M开机标清
-rtp://239.77.0.14:5146
-#EXTINF:-1 tvg-id="6724" tvg-name="CCTV-2" tvg-chno="269",CCTV-2财经
-rtp://239.77.0.31:5146
-#EXTINF:-1 tvg-id="5357" tvg-name="CCTV-3" tvg-chno="270",CCTV-3综艺
-rtp://239.77.0.32:5146
-#EXTINF:-1 tvg-id="6717" tvg-name="CCTV-4" tvg-chno="271",CCTV-4中文国际
-rtp://239.77.0.33:5146
-#EXTINF:-1 tvg-id="5358" tvg-name="CCTV-5" tvg-chno="272",CCTV-5体育
-rtp://239.77.0.34:5146
-#EXTINF:-1 tvg-name="CCTV5" tvg-chno="273",CCTV5
-rtp://239.253.43.161:5146
-#EXTINF:-1 tvg-name="CCTV5" tvg-chno="274",CCTV5
-rtp://239.253.43.245:5146
-#EXTINF:-1 tvg-name="CCTV5" tvg-chno="275",CCTV5
-rtp://239.77.1.241:5146
-#EXTINF:-1 tvg-name="CCTV5+" tvg-chno="276",CCTV5+
-rtp://239.77.1.146:5146
-#EXTINF:-1 tvg-name="CCTV5+" tvg-chno="277",CCTV5+
-rtp://239.77.1.147:5146
-#EXTINF:-1 tvg-id="5359" tvg-name="CCTV-6" tvg-chno="278",CCTV-6电影
-rtp://239.77.0.35:5146
-#EXTINF:-1 tvg-id="6719" tvg-name="CCTV-7" tvg-chno="279",CCTV-7国防军事
-rtp://239.77.0.36:5146
-#EXTINF:-1 tvg-id="5360" tvg-name="CCTV-8" tvg-chno="280",CCTV-8电视剧
-rtp://239.77.0.37:5146
-#EXTINF:-1 tvg-id="6617" tvg-name="CCTV-9" tvg-chno="281",CCTV-9纪录
-rtp://239.77.0.38:5146
-#EXTINF:-1 tvg-name="CCTV9" tvg-chno="282",CCTV9
-rtp://239.77.1.65:5146
-#EXTINF:-1 tvg-id="6721" tvg-name="CCTV-10" tvg-chno="283",CCTV-10科教
-rtp://239.77.0.39:5146
-#EXTINF:-1 tvg-id="6757" tvg-name="CCTV-11" tvg-chno="284",CCTV-11戏曲
-rtp://239.77.0.40:5146
-#EXTINF:-1 tvg-name="CCTV11" tvg-chno="285",CCTV11
-rtp://239.77.1.42:5146
-#EXTINF:-1 tvg-id="6737" tvg-name="CCTV-12" tvg-chno="286",CCTV-12社会与法
-rtp://239.77.0.41:5146
-#EXTINF:-1 tvg-id="6723" tvg-name="CCTV-13" tvg-chno="287",CCTV-13新闻
-rtp://239.77.0.42:5146
-#EXTINF:-1 tvg-id="6722" tvg-name="CCTV-14" tvg-chno="288",CCTV-14少儿
-rtp://239.77.0.43:5146
-#EXTINF:-1 tvg-id="6720" tvg-name="CCTV-15" tvg-chno="289",CCTV-15音乐
-rtp://239.77.0.44:5146
-#EXTINF:-1 tvg-name="CCTV15" tvg-chno="290",CCTV15
-rtp://239.77.1.11:5146
-#EXTINF:-1 tvg-name="CCTV16" tvg-chno="291",CCTV16
-rtp://239.77.0.208:5146
-#EXTINF:-1 tvg-name="CCTV16" tvg-chno="292",CCTV16
-rtp://239.77.1.133:5146
-#EXTINF:-1 tvg-name="CCTV16" tvg-chno="293",CCTV16
-rtp://239.77.1.76:5146
-#EXTINF:-1 tvg-name="CCTV16" tvg-chno="294",CCTV16
-rtp://239.77.1.98:5146
-#EXTINF:-1 tvg-id="10001163" tvg-name="CCTV-17" tvg-chno="295",CCTV-17农业
-rtp://239.77.0.115:5146
-#EXTINF:-1 tvg-name="CCTV17" tvg-chno="296",CCTV17
-rtp://239.77.1.123:5146
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-chno="297",CCTV兵器科技
-rtp://239.77.1.196:5146
-#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-chno="298",CCTV风云音乐
-rtp://239.77.1.199:5146
-#EXTINF:-1 tvg-id="5517" tvg-name="CGTN" tvg-chno="299",CGTN
-rtp://239.77.0.45:5146
-#EXTINF:-1 tvg-name="CGTN" tvg-chno="300",CGTN
-rtp://239.77.1.27:5146
-#EXTINF:-1 tvg-name="中学生" tvg-chno="301",中央新影中学生
-rtp://239.77.1.195:5146
-#EXTINF:-1 tvg-name="发现之旅" tvg-chno="302",中央新影发现之旅
-rtp://239.253.43.127:5146
-#EXTINF:-1 tvg-name="发现之旅" tvg-chno="303",中央新影发现之旅
-rtp://239.77.1.112:5146
-#EXTINF:-1 tvg-name="老故事" tvg-chno="304",中央新影老故事
-rtp://239.77.1.197:5146
-#EXTINF:-1 tvg-id="11934" tvg-name="老故事" tvg-chno="305",老故事
+#EXTINF:-1 tvg-name="湖南卫视4K" group-title="广东电信4K",湖南卫视4K
+rtp://239.77.0.56:5146
+#EXTINF:-1 tvg-name="湖南卫视4K" group-title="广东电信4K",湖南卫视4K
+rtp://239.77.1.30:5146
+#EXTINF:-1 tvg-name="浙江卫视4K" group-title="广东电信4K",浙江卫视4K
+rtp://239.77.0.58:5146
+#EXTINF:-1 tvg-name="浙江卫视4K" group-title="广东电信4K",浙江卫视4K
+rtp://239.77.1.32:5146
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="广东电信4K",江苏卫视4K
+rtp://239.77.0.57:5146
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="广东电信4K",江苏卫视4K
+rtp://239.77.1.36:5146
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="广东电信4K",东方卫视4K
+rtp://239.77.0.59:5146
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="广东电信4K",东方卫视4K
+rtp://239.77.1.34:5146
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="广东电信4K",北京卫视4K
+rtp://239.77.0.2:5146
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="广东电信4K",北京卫视4K
+rtp://239.77.0.3:5146
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="广东电信4K",北京卫视4K
+rtp://239.77.0.233:5146
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="广东电信4K",北京卫视4K
+rtp://239.77.1.13:5146
+#EXTINF:-1 tvg-name="四川卫视4K" group-title="广东电信4K",四川卫视4K
+rtp://239.77.0.60:5146
+#EXTINF:-1 tvg-name="四川卫视4K" group-title="广东电信4K",四川卫视4K
+rtp://239.77.1.38:5146
+#EXTINF:-1 tvg-name="山东卫视4K" group-title="广东电信4K",山东卫视4K
+rtp://239.77.0.61:5146
+#EXTINF:-1 tvg-name="山东卫视4K" group-title="广东电信4K",山东卫视4K
+rtp://239.77.1.37:5146
+
+#EXTINF:-1 tvg-name="CCTV-1" group-title="广东电信央视",CCTV-1
+rtp://239.77.0.129:5146
+#EXTINF:-1 tvg-name="CCTV-1" group-title="广东电信央视",CCTV-1
+rtp://239.77.1.144:5146
+#EXTINF:-1 tvg-name="CCTV-1" group-title="广东电信央视",CCTV-1
+rtp://239.77.1.17:5146
+#EXTINF:-1 tvg-name="CCTV-1" group-title="广东电信央视",CCTV-1
+rtp://239.77.0.86:5146
+#EXTINF:-1 tvg-name="CCTV-1" group-title="广东电信央视",CCTV-1
+rtp://239.77.0.119:5146
+#EXTINF:-1 tvg-name="CCTV-2" group-title="广东电信央视",CCTV-2
+rtp://239.77.1.158:5146
+#EXTINF:-1 tvg-name="CCTV-2" group-title="广东电信央视",CCTV-2
+rtp://239.253.43.17:5146
+#EXTINF:-1 tvg-name="CCTV-2" group-title="广东电信央视",CCTV-2
+rtp://239.77.0.137:5146
+#EXTINF:-1 tvg-name="CCTV-3" group-title="广东电信央视",CCTV-3
+rtp://239.77.0.169:5146
+#EXTINF:-1 tvg-name="CCTV-3" group-title="广东电信央视",CCTV-3
+rtp://239.77.0.175:5146
+#EXTINF:-1 tvg-name="CCTV-4" group-title="广东电信央视",CCTV-4
+rtp://239.77.1.163:5146
+#EXTINF:-1 tvg-name="CCTV-4" group-title="广东电信央视",CCTV-4
+rtp://239.77.1.166:5146
+#EXTINF:-1 tvg-name="CCTV-4" group-title="广东电信央视",CCTV-4
+rtp://239.77.0.78:5146
+#EXTINF:-1 tvg-name="CCTV4美洲" group-title="广东电信央视",CCTV4美洲
+rtp://239.253.43.121:5146
+#EXTINF:-1 tvg-name="CCTV4欧洲" group-title="广东电信央视",CCTV4欧洲
+rtp://239.253.43.120:5146
+#EXTINF:-1 tvg-name="CCTV-5" group-title="广东电信央视",CCTV-5
+rtp://239.77.0.170:5146
+#EXTINF:-1 tvg-name="CCTV-5" group-title="广东电信央视",CCTV-5
+rtp://239.77.0.177:5146
+#EXTINF:-1 tvg-name="CCTV5+" group-title="广东电信央视",CCTV5+
+rtp://239.77.0.87:5146
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="广东电信央视",CCTV-5+
+rtp://239.77.1.31:5146
+#EXTINF:-1 tvg-name="CCTV-6" group-title="广东电信央视",CCTV-6
+rtp://239.77.0.171:5146
+#EXTINF:-1 tvg-name="CCTV-6" group-title="广东电信央视",CCTV-6
+rtp://239.77.0.178:5146
+#EXTINF:-1 tvg-name="CCTV-7" group-title="广东电信央视",CCTV-7
+rtp://239.77.1.167:5146
+#EXTINF:-1 tvg-name="CCTV-7" group-title="广东电信央视",CCTV-7
+rtp://239.77.1.159:5146
+#EXTINF:-1 tvg-name="CCTV-7" group-title="广东电信央视",CCTV-7
+rtp://239.77.0.138:5146
+#EXTINF:-1 tvg-name="CCTV-8" group-title="广东电信央视",CCTV-8
+rtp://239.77.0.172:5146
+#EXTINF:-1 tvg-name="CCTV-8" group-title="广东电信央视",CCTV-8
+rtp://239.77.0.181:5146
+#EXTINF:-1 tvg-name="CCTV-9" group-title="广东电信央视",CCTV-9
+rtp://239.77.1.160:5146
+#EXTINF:-1 tvg-name="CCTV-9" group-title="广东电信央视",CCTV-9
+rtp://239.77.1.168:5146
+#EXTINF:-1 tvg-name="CCTV-9" group-title="广东电信央视",CCTV-9
+rtp://239.77.0.135:5146
+#EXTINF:-1 tvg-name="CCTV-10" group-title="广东电信央视",CCTV-10
+rtp://239.77.1.113:5146
+#EXTINF:-1 tvg-name="CCTV-10" group-title="广东电信央视",CCTV-10
+rtp://239.77.1.169:5146
+#EXTINF:-1 tvg-name="CCTV-10" group-title="广东电信央视",CCTV-10
+rtp://239.77.0.134:5146
+#EXTINF:-1 tvg-name="CCTV-11" group-title="广东电信央视",CCTV-11
+rtp://239.77.1.108:5146
+#EXTINF:-1 tvg-name="CCTV-11" group-title="广东电信央视",CCTV-11
+rtp://239.77.1.238:5146
+#EXTINF:-1 tvg-name="CCTV-12" group-title="广东电信央视",CCTV-12
+rtp://239.77.1.109:5146
+#EXTINF:-1 tvg-name="CCTV-12" group-title="广东电信央视",CCTV-12
+rtp://239.77.1.170:5146
+#EXTINF:-1 tvg-name="CCTV-12" group-title="广东电信央视",CCTV-12
+rtp://239.77.1.190:5146
+#EXTINF:-1 tvg-name="CCTV-12" group-title="广东电信央视",CCTV-12
+rtp://239.77.0.136:5146
+#EXTINF:-1 tvg-name="CCTV-13" group-title="广东电信央视",CCTV-13
+rtp://239.253.43.196:5146
+#EXTINF:-1 tvg-name="CCTV-13" group-title="广东电信央视",CCTV-13
+rtp://239.77.0.188:5146
+#EXTINF:-1 tvg-name="CCTV-14" group-title="广东电信央视",CCTV-14
+rtp://239.77.1.161:5146
+#EXTINF:-1 tvg-name="CCTV-14" group-title="广东电信央视",CCTV-14
+rtp://239.77.1.171:5146
+#EXTINF:-1 tvg-name="CCTV-14" group-title="广东电信央视",CCTV-14
+rtp://239.77.0.133:5146
+#EXTINF:-1 tvg-name="CCTV-15" group-title="广东电信央视",CCTV-15
+rtp://239.77.1.120:5146
+#EXTINF:-1 tvg-name="CCTV-15" group-title="广东电信央视",CCTV-15
+rtp://239.77.1.239:5146
+#EXTINF:-1 tvg-name="CCTV-16" group-title="广东电信央视",CCTV-16
+rtp://239.77.0.165:5146
+#EXTINF:-1 tvg-name="CCTV-17" group-title="广东电信央视",CCTV-17
+rtp://239.77.1.121:5146
+#EXTINF:-1 tvg-name="CCTV-17" group-title="广东电信央视",CCTV-17农业
+rtp://239.77.0.198:5146
+#EXTINF:-1 tvg-name="CGTN" group-title="广东电信央视",CGTN英语
+rtp://239.77.0.199:5146
+#EXTINF:-1 tvg-name="CGTN英文记录" group-title="广东电信央视",CGTN英文记录
+rtp://239.253.43.122:5146
+#EXTINF:-1 tvg-name="CGTN西班牙语" group-title="广东电信央视",CGTN西班牙语
+rtp://239.77.0.221:5146
+#EXTINF:-1 tvg-name="CGTN法语" group-title="广东电信央视",CGTN法语
+rtp://239.77.0.228:5146
+#EXTINF:-1 tvg-name="CGTN阿拉伯语" group-title="广东电信央视",CGTN阿拉伯语
+rtp://239.253.43.200:5146
+#EXTINF:-1 tvg-name="CGTN俄语" group-title="广东电信央视",CGTN俄语
+rtp://239.253.43.201:5146
+#EXTINF:-1 tvg-name="兵器科技" group-title="广东电信央视",兵器科技
+rtp://239.253.43.9:5146
+#EXTINF:-1 tvg-name="兵器科技" group-title="广东电信央视",兵器科技
+rtp://239.253.43.18:5146
+#EXTINF:-1 tvg-name="电视指南" group-title="广东电信央视",电视指南
+rtp://239.253.43.10:5146
+#EXTINF:-1 tvg-name="电视指南" group-title="广东电信央视",电视指南
+rtp://239.253.43.19:5146
+#EXTINF:-1 tvg-name="风云足球" group-title="广东电信央视",风云足球
+rtp://239.253.43.14:5146
+#EXTINF:-1 tvg-name="风云足球" group-title="广东电信央视",风云足球
+rtp://239.253.43.20:5146
+#EXTINF:-1 tvg-name="央视台球" group-title="广东电信央视",央视台球
+rtp://239.253.43.11:5146
+#EXTINF:-1 tvg-name="央视台球" group-title="广东电信央视",央视台球
+rtp://239.253.43.21:5146
+#EXTINF:-1 tvg-name="高尔夫网球" group-title="广东电信央视",高尔夫网球
+rtp://239.253.43.12:5146
+#EXTINF:-1 tvg-name="高尔夫网球" group-title="广东电信央视",高尔夫网球
+rtp://239.253.43.22:5146
+#EXTINF:-1 tvg-name="女性时尚" group-title="广东电信央视",女性时尚
+rtp://239.253.43.8:5146
+#EXTINF:-1 tvg-name="女性时尚" group-title="广东电信央视",女性时尚
+rtp://239.253.43.23:5146
+#EXTINF:-1 tvg-name="世界地理" group-title="广东电信央视",世界地理
+rtp://239.253.43.7:5146
+#EXTINF:-1 tvg-name="世界地理" group-title="广东电信央视",世界地理
+rtp://239.253.43.24:5146
+#EXTINF:-1 tvg-name="怀旧剧场" group-title="广东电信央视",怀旧剧场
+rtp://239.253.43.5:5146
+#EXTINF:-1 tvg-name="怀旧剧场" group-title="广东电信央视",怀旧剧场
+rtp://239.253.43.25:5146
+#EXTINF:-1 tvg-name="风云剧场" group-title="广东电信央视",风云剧场
+rtp://239.253.43.16:5146
+#EXTINF:-1 tvg-name="风云剧场" group-title="广东电信央视",风云剧场
+rtp://239.253.43.26:5146
+#EXTINF:-1 tvg-name="央视文化精品" group-title="广东电信央视",央视文化精品
+rtp://239.253.43.13:5146
+#EXTINF:-1 tvg-name="央视精品" group-title="广东电信央视",央视精品
+rtp://239.253.43.27:5146
+#EXTINF:-1 tvg-name="第一剧场" group-title="广东电信央视",第一剧场
+rtp://239.253.43.15:5146
+#EXTINF:-1 tvg-name="第一剧场" group-title="广东电信央视",第一剧场
+rtp://239.253.43.28:5146
+#EXTINF:-1 tvg-name="风云音乐" group-title="广东电信央视",风云音乐
+rtp://239.253.43.6:5146
+#EXTINF:-1 tvg-name="风云音乐" group-title="广东电信央视",风云音乐
+rtp://239.253.43.29:5146
+#EXTINF:-1 tvg-name="卫生健康" group-title="广东电信央视",卫生健康
+rtp://239.77.0.212:5146
+#EXTINF:-1 tvg-name="老故事" group-title="广东电信央视",老故事
 rtp://239.77.0.220:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="306",广东卫视
-rtp://239.77.0.191:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="307",广东卫视
-rtp://239.77.0.238:5146
-#EXTINF:-1 tvg-name="广东卫视" tvg-chno="308",广东卫视
-rtp://239.77.0.242:5146
-#EXTINF:-1 tvg-id="840347058" tvg-name="广东卫视" tvg-chno="309",广东卫视时移专用
+#EXTINF:-1 tvg-name="老故事" group-title="广东电信央视",老故事
+rtp://239.77.1.197:5146
+#EXTINF:-1 tvg-name="中学生" group-title="广东电信央视",中学生
+rtp://239.77.1.195:5146
+#EXTINF:-1 tvg-name="发现之旅" group-title="广东电信央视",发现之旅
+rtp://239.253.43.127:5146
+#EXTINF:-1 tvg-name="发现之旅" group-title="广东电信央视",发现之旅
+rtp://239.77.1.112:5146
+
+#EXTINF:-1 tvg-name="广东卫视" group-title="广东电信省台",广东卫视
+rtp://239.77.0.166:5146
+#EXTINF:-1 tvg-name="广东卫视" group-title="广东电信省台",广东卫视
+rtp://239.77.0.4:5146
+#EXTINF:-1 tvg-name="广东卫视" group-title="广东电信省台",广东卫视
+rtp://239.77.1.152:5146
+#EXTINF:-1 tvg-name="广东卫视" group-title="广东电信省台",广东卫视
+rtp://239.77.1.19:5146
+#EXTINF:-1 tvg-name="广东卫视" group-title="广东电信省台",广东卫视
 rtp://239.77.0.84:5146
-#EXTINF:-1 tvg-id="83789163" tvg-name="广东珠江" tvg-chno="310",广东珠江
+#EXTINF:-1 tvg-name="广东珠江" group-title="广东电信省台",广东珠江
 rtp://239.77.0.1:5146
-#EXTINF:-1 tvg-name="广东珠江" tvg-chno="311",广东珠江
+#EXTINF:-1 tvg-name="广东珠江" group-title="广东电信省台",广东珠江
 rtp://239.77.1.94:5146
-#EXTINF:-1 tvg-name="广东珠江电影" tvg-chno="312",广东珠江电影
-rtp://239.77.1.181:5146
-#EXTINF:-1 tvg-id="320917527" tvg-name="广东新闻" tvg-chno="313",广东新闻
+#EXTINF:-1 tvg-name="广东珠江" group-title="广东电信省台",广东珠江
+rtp://239.77.0.114:5146
+#EXTINF:-1 tvg-name="广东新闻" group-title="广东电信省台",广东新闻
 rtp://239.77.0.173:5146
-#EXTINF:-1 tvg-name="广东新闻" tvg-chno="314",广东新闻
-rtp://239.77.0.190:5146
-#EXTINF:-1 tvg-id="10001723" tvg-name="广东民生" tvg-chno="315",广东民生
+#EXTINF:-1 tvg-name="广东民生" group-title="广东电信省台",广东民生
 rtp://239.77.0.225:5146
-#EXTINF:-1 tvg-id="8017" tvg-name="广东体育" tvg-chno="316",广东体育
+#EXTINF:-1 tvg-name="广东体育" group-title="广东电信省台",广东体育
 rtp://239.77.0.112:5146
-#EXTINF:-1 tvg-name="广东体育" tvg-chno="317",广东体育
-rtp://239.77.1.97:5146
-#EXTINF:-1 tvg-id="10001724" tvg-name="广东影视" tvg-chno="318",广东影视
-rtp://239.77.0.217:5146
-#EXTINF:-1 tvg-id="10001722" tvg-name="广东少儿" tvg-chno="319",广东少儿
-rtp://239.77.0.250:5146
-#EXTINF:-1 tvg-id="10001721" tvg-name="大湾区卫视" tvg-chno="320",大湾区卫视
-rtp://239.77.0.215:5146
-#EXTINF:-1 tvg-name="大湾区卫视" tvg-chno="321",大湾区卫视
-rtp://239.77.1.12:5146
-#EXTINF:-1 tvg-id="6142" tvg-name="经济科教" tvg-chno="322",经济科教
+#EXTINF:-1 tvg-name="广东体育" group-title="广东电信省台",广东体育
+rtp://239.77.0.168:5146
+#EXTINF:-1 tvg-name="经济科教" group-title="广东电信省台",经济科教
 rtp://239.77.0.85:5146
-#EXTINF:-1 tvg-id="6156" tvg-name="广东移动" tvg-chno="323",广东移动
-rtp://239.77.0.20:5146
-#EXTINF:-1 tvg-id="320918165" tvg-name="嘉佳卡通" tvg-chno="324",嘉佳卡通
+#EXTINF:-1 tvg-name="经济科教" group-title="广东电信省台",经济科教
+rtp://239.77.0.167:5146
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="广东电信省台",大湾区卫视
+rtp://239.77.0.215:5146
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="广东电信省台",大湾区卫视
+rtp://239.77.1.12:5146
+#EXTINF:-1 tvg-name="广东影视" group-title="广东电信省台",广东影视
+rtp://239.77.0.217:5146
+#EXTINF:-1 tvg-name="广东少儿" group-title="广东电信省台",广东少儿
+rtp://239.77.0.250:5146
+#EXTINF:-1 tvg-name="嘉佳卡通" group-title="广东电信省台",嘉佳卡通
 rtp://239.77.0.179:5146
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-chno="325",广东嘉佳卡通
+#EXTINF:-1 tvg-name="嘉佳卡通" group-title="广东电信省台",嘉佳卡通
 rtp://239.77.1.15:5146
-#EXTINF:-1 tvg-id="6159" tvg-name="南方购物" tvg-chno="326",南方购物
-rtp://239.77.0.22:5146
-#EXTINF:-1 tvg-id="6237" tvg-name="南方购物" tvg-chno="327",南方购物-精选
+#EXTINF:-1 tvg-name="南方购物" group-title="广东电信省台",南方购物
 rtp://239.77.0.19:5146
-#EXTINF:-1 tvg-id="669448381" tvg-name="岭南戏曲" tvg-chno="328",岭南戏曲
+#EXTINF:-1 tvg-name="南方购物" group-title="广东电信省台",南方购物
+rtp://239.77.0.22:5146
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="广东电信省台",岭南戏曲
 rtp://239.77.0.122:5146
-#EXTINF:-1 tvg-name="现代教育" tvg-chno="329",广东现代教育
+#EXTINF:-1 tvg-name="现代教育" group-title="广东电信省台",现代教育
 rtp://239.77.0.213:5146
-#EXTINF:-1 tvg-id="571070943" tvg-name="三沙卫视" tvg-chno="330",三沙卫视
-rtp://239.253.43.113:5146
-#EXTINF:-1 tvg-name="三沙卫视" tvg-chno="331",三沙卫视
-rtp://239.77.0.152:5146
-#EXTINF:-1 tvg-name="三沙卫视" tvg-chno="332",三沙卫视
-rtp://239.77.1.117:5146
-#EXTINF:-1 tvg-id="98558818" tvg-name="东南卫视" tvg-chno="333",东南卫视
-rtp://239.77.0.146:5146
-#EXTINF:-1 tvg-name="东南卫视" tvg-chno="334",东南卫视
-rtp://239.77.1.1:5146
-#EXTINF:-1 tvg-name="东南卫视" tvg-chno="335",东南卫视
-rtp://239.77.1.213:5146
-#EXTINF:-1 tvg-name="东方卫视" tvg-chno="336",东方卫视
-rtp://239.77.1.48:5146
-#EXTINF:-1 tvg-id="840337788" tvg-name="东方卫视" tvg-chno="337",东方卫视时移专用
-rtp://239.77.0.98:5146
-#EXTINF:-1 tvg-id="488774603" tvg-name="云南卫视" tvg-chno="338",云南卫视
-rtp://239.253.43.100:5146
-#EXTINF:-1 tvg-name="云南卫视" tvg-chno="339",云南卫视
-rtp://239.77.1.72:5146
-#EXTINF:-1 tvg-id="817309842" tvg-name="兵团卫视" tvg-chno="340",兵团卫视
-rtp://239.77.0.48:5146
-#EXTINF:-1 tvg-name="兵团卫视" tvg-chno="341",兵团卫视
-rtp://239.77.0.77:5146
-#EXTINF:-1 tvg-name="兵团卫视" tvg-chno="342",兵团卫视
-rtp://239.77.1.80:5146
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-chno="343",内蒙古卫视
-rtp://239.77.0.70:5146
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-chno="344",内蒙古卫视
-rtp://239.77.1.55:5146
-#EXTINF:-1 tvg-name="北京卫视" tvg-chno="345",北京卫视
-rtp://239.77.0.51:5146
-#EXTINF:-1 tvg-id="840347062" tvg-name="北京卫视" tvg-chno="346",北京卫视时移专用
-rtp://239.77.0.91:5146
-#EXTINF:-1 tvg-id="7278" tvg-name="厦门卫视" tvg-chno="347",厦门卫视
-rtp://239.77.0.96:5146
-#EXTINF:-1 tvg-id="98557072" tvg-name="吉林卫视" tvg-chno="348",吉林卫视
-rtp://239.77.0.150:5146
-#EXTINF:-1 tvg-name="吉林卫视" tvg-chno="349",吉林卫视
-rtp://239.77.1.45:5146
-#EXTINF:-1 tvg-id="840347074" tvg-name="四川卫视" tvg-chno="350",四川卫视时移专用
-rtp://239.77.0.159:5146
-#EXTINF:-1 tvg-name="天津卫视" tvg-chno="351",天津卫视
-rtp://239.77.0.52:5146
-#EXTINF:-1 tvg-id="7277" tvg-name="天津卫视" tvg-chno="352",天津卫视
-rtp://239.77.0.97:5146
-#EXTINF:-1 tvg-id="817310023" tvg-name="宁夏卫视" tvg-chno="353",宁夏卫视
-rtp://239.77.0.49:5146
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-chno="354",宁夏卫视
-rtp://239.77.0.73:5146
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-chno="355",宁夏卫视
-rtp://239.77.1.47:5146
-#EXTINF:-1 tvg-id="10377" tvg-name="安徽卫视" tvg-chno="356",安徽卫视
-rtp://239.77.0.183:5146
-#EXTINF:-1 tvg-name="安徽卫视" tvg-chno="357",安徽卫视
-rtp://239.77.0.50:5146
-#EXTINF:-1 tvg-name="山东卫视" tvg-chno="358",山东卫视
-rtp://239.77.0.53:5146
-#EXTINF:-1 tvg-name="山东卫视" tvg-chno="359",山东卫视
-rtp://239.77.1.66:5146
-#EXTINF:-1 tvg-id="840337792" tvg-name="山东卫视" tvg-chno="360",山东卫视时移专用
-rtp://239.77.0.94:5146
-#EXTINF:-1 tvg-name="山东教育" tvg-chno="361",山东教育卫视
-rtp://239.77.1.35:5146
-#EXTINF:-1 tvg-id="5759" tvg-name="山西卫视" tvg-chno="362",山西卫视
-rtp://239.77.0.69:5146
-#EXTINF:-1 tvg-name="山西卫视" tvg-chno="363",山西卫视
-rtp://239.77.1.74:5146
-#EXTINF:-1 tvg-id="10001162" tvg-name="广西卫视" tvg-chno="364",广西卫视
-rtp://239.77.0.139:5146
-#EXTINF:-1 tvg-name="广西卫视" tvg-chno="365",广西卫视
-rtp://239.77.1.59:5146
-#EXTINF:-1 tvg-id="4668" tvg-name="延边卫视" tvg-chno="366",吉林延边卫视
-rtp://239.77.0.10:5146
-#EXTINF:-1 tvg-name="延边卫视" tvg-chno="367",延边卫视
-rtp://239.77.1.99:5146
-#EXTINF:-1 tvg-id="817310115" tvg-name="新疆卫视" tvg-chno="368",新疆卫视
-rtp://239.77.0.47:5146
-#EXTINF:-1 tvg-name="新疆卫视" tvg-chno="369",新疆卫视
-rtp://239.77.0.75:5146
-#EXTINF:-1 tvg-name="新疆卫视" tvg-chno="370",新疆卫视
-rtp://239.77.1.53:5146
-#EXTINF:-1 tvg-name="江苏卫视" tvg-chno="371",江苏卫视
-rtp://239.77.1.40:5146
-#EXTINF:-1 tvg-id="840347109" tvg-name="江苏卫视" tvg-chno="372",江苏卫视时移专用
-rtp://239.77.0.90:5146
-#EXTINF:-1 tvg-id="98560530" tvg-name="江西卫视" tvg-chno="373",江西卫视
-rtp://239.77.0.149:5146
-#EXTINF:-1 tvg-name="江西卫视" tvg-chno="374",江西卫视
-rtp://239.77.0.54:5146
-#EXTINF:-1 tvg-name="江西卫视" tvg-chno="375",江西卫视
-rtp://239.77.1.73:5146
-#EXTINF:-1 tvg-id="98557151" tvg-name="河北卫视" tvg-chno="376",河北卫视
-rtp://239.77.0.148:5146
-#EXTINF:-1 tvg-name="河北卫视" tvg-chno="377",河北卫视
-rtp://239.77.1.60:5146
-#EXTINF:-1 tvg-id="367378145" tvg-name="河南卫视" tvg-chno="378",河南卫视
-rtp://239.77.0.17:5146
-#EXTINF:-1 tvg-name="河南卫视" tvg-chno="379",河南卫视
-rtp://239.77.1.58:5146
-#EXTINF:-1 tvg-id="840347168" tvg-name="浙江卫视" tvg-chno="380",浙江卫视时移专用
-rtp://239.77.0.89:5146
-#EXTINF:-1 tvg-id="488773815" tvg-name="海南卫视" tvg-chno="381",海南卫视
-rtp://239.253.43.101:5146
-#EXTINF:-1 tvg-name="海南卫视" tvg-chno="382",海南卫视
-rtp://239.77.1.51:5146
-#EXTINF:-1 tvg-name="深圳卫视" tvg-chno="383",深圳卫视
-rtp://239.77.0.55:5146
-#EXTINF:-1 tvg-id="840347070" tvg-name="深圳卫视时移专用(深圳卫视)" tvg-chno="384",深圳卫视时移专用
-rtp://239.77.0.92:5146
-#EXTINF:-1 tvg-id="6817" tvg-name="湖北卫视" tvg-chno="385",湖北卫视
-rtp://239.77.0.95:5146
-#EXTINF:-1 tvg-name="湖北卫视" tvg-chno="386",湖北卫视
-rtp://239.77.1.44:5146
-#EXTINF:-1 tvg-id="840347076" tvg-name="湖南卫视" tvg-chno="387",湖南卫视时移专用
+#EXTINF:-1 tvg-name="广东移动" group-title="广东电信省台",广东移动
+rtp://239.77.0.20:5146
+
+#EXTINF:-1 tvg-name="湖南卫视" group-title="广东电信卫视",湖南卫视
+rtp://239.77.0.6:5146
+#EXTINF:-1 tvg-name="湖南卫视" group-title="广东电信卫视",湖南卫视
+rtp://239.77.1.5:5146
+#EXTINF:-1 tvg-name="湖南卫视" group-title="广东电信卫视",湖南卫视
+rtp://239.77.1.129:5146
+#EXTINF:-1 tvg-name="湖南卫视" group-title="广东电信卫视",湖南卫视
+rtp://239.77.0.127:5146
+#EXTINF:-1 tvg-name="湖南卫视" group-title="广东电信卫视",湖南卫视
 rtp://239.77.0.88:5146
-#EXTINF:-1 tvg-id="527111723" tvg-name="甘肃卫视" tvg-chno="388",甘肃卫视
-rtp://239.77.0.189:5146
-#EXTINF:-1 tvg-name="甘肃卫视" tvg-chno="389",甘肃卫视
-rtp://239.77.0.76:5146
-#EXTINF:-1 tvg-name="甘肃卫视" tvg-chno="390",甘肃卫视
-rtp://239.77.1.57:5146
-#EXTINF:-1 tvg-id="817309966" tvg-name="西藏卫视" tvg-chno="391",西藏卫视
-rtp://239.77.0.46:5146
-#EXTINF:-1 tvg-name="西藏卫视" tvg-chno="392",西藏卫视
-rtp://239.77.0.74:5146
-#EXTINF:-1 tvg-name="西藏卫视" tvg-chno="393",西藏卫视
-rtp://239.77.1.49:5146
-#EXTINF:-1 tvg-id="11897" tvg-name="贵州卫视" tvg-chno="394",贵州卫视
-rtp://239.77.0.230:5146
-#EXTINF:-1 tvg-name="贵州卫视" tvg-chno="395",贵州卫视
-rtp://239.77.1.61:5146
-#EXTINF:-1 tvg-id="8837" tvg-name="辽宁卫视" tvg-chno="396",辽宁卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="广东电信卫视",浙江卫视
+rtp://239.77.0.12:5146
+#EXTINF:-1 tvg-name="浙江卫视" group-title="广东电信卫视",浙江卫视
+rtp://239.77.1.150:5146
+#EXTINF:-1 tvg-name="浙江卫视" group-title="广东电信卫视",浙江卫视
+rtp://239.77.1.33:5146
+#EXTINF:-1 tvg-name="浙江卫视" group-title="广东电信卫视",浙江卫视
+rtp://239.77.0.125:5146
+#EXTINF:-1 tvg-name="浙江卫视" group-title="广东电信卫视",浙江卫视
+rtp://239.77.0.89:5146
+#EXTINF:-1 tvg-name="江苏卫视" group-title="广东电信卫视",江苏卫视
+rtp://239.77.0.7:5146
+#EXTINF:-1 tvg-name="江苏卫视" group-title="广东电信卫视",江苏卫视
+rtp://239.77.1.18:5146
+#EXTINF:-1 tvg-name="江苏卫视" group-title="广东电信卫视",江苏卫视
+rtp://239.77.1.149:5146
+#EXTINF:-1 tvg-name="江苏卫视" group-title="广东电信卫视",江苏卫视
+rtp://239.77.0.126:5146
+#EXTINF:-1 tvg-name="江苏卫视" group-title="广东电信卫视",江苏卫视
+rtp://239.77.0.90:5146
+#EXTINF:-1 tvg-name="东方卫视" group-title="广东电信卫视",东方卫视
+rtp://239.77.0.5:5146
+#EXTINF:-1 tvg-name="东方卫视" group-title="广东电信卫视",东方卫视
+rtp://239.77.1.156:5146
+#EXTINF:-1 tvg-name="东方卫视" group-title="广东电信卫视",东方卫视
+rtp://239.77.1.218:5146
+#EXTINF:-1 tvg-name="东方卫视" group-title="广东电信卫视",东方卫视
+rtp://239.77.0.98:5146
+#EXTINF:-1 tvg-name="安徽卫视" group-title="广东电信卫视",安徽卫视
+rtp://239.77.0.183:5146
+#EXTINF:-1 tvg-name="安徽卫视" group-title="广东电信卫视",安徽卫视
+rtp://239.77.1.92:5146
+#EXTINF:-1 tvg-name="安徽卫视" group-title="广东电信卫视",安徽卫视
+rtp://239.77.1.157:5146
+#EXTINF:-1 tvg-name="北京卫视" group-title="广东电信卫视",北京卫视
+rtp://239.77.1.151:5146
+#EXTINF:-1 tvg-name="北京卫视" group-title="广东电信卫视",北京卫视
+rtp://239.77.0.232:5146
+#EXTINF:-1 tvg-name="北京卫视" group-title="广东电信卫视",北京卫视
+rtp://239.77.1.4:5146
+#EXTINF:-1 tvg-name="北京卫视" group-title="广东电信卫视",北京卫视
+rtp://239.77.0.91:5146
+#EXTINF:-1 tvg-name="天津卫视" group-title="广东电信卫视",天津卫视
+rtp://239.77.0.97:5146
+#EXTINF:-1 tvg-name="天津卫视" group-title="广东电信卫视",天津卫视
+rtp://239.77.1.182:5146
+#EXTINF:-1 tvg-name="天津卫视" group-title="广东电信卫视",天津卫视
+rtp://239.77.1.141:5146
+#EXTINF:-1 tvg-name="天津卫视" group-title="广东电信卫视",天津卫视
+rtp://239.77.0.131:5146
+#EXTINF:-1 tvg-name="山东卫视" group-title="广东电信卫视",山东卫视
+rtp://239.77.0.8:5146
+#EXTINF:-1 tvg-name="山东卫视" group-title="广东电信卫视",山东卫视
+rtp://239.77.1.142:5146
+#EXTINF:-1 tvg-name="山东卫视" group-title="广东电信卫视",山东卫视
+rtp://239.77.1.153:5146
+#EXTINF:-1 tvg-name="山东卫视" group-title="广东电信卫视",山东卫视
+rtp://239.77.0.132:5146
+#EXTINF:-1 tvg-name="山东卫视" group-title="广东电信卫视",山东卫视
+rtp://239.77.0.94:5146
+#EXTINF:-1 tvg-name="江西卫视" group-title="广东电信卫视",江西卫视
+rtp://239.77.0.149:5146
+#EXTINF:-1 tvg-name="江西卫视" group-title="广东电信卫视",江西卫视
+rtp://239.77.1.219:5146
+#EXTINF:-1 tvg-name="湖北卫视" group-title="广东电信卫视",湖北卫视
+rtp://239.77.0.95:5146
+#EXTINF:-1 tvg-name="湖北卫视" group-title="广东电信卫视",湖北卫视
+rtp://239.77.1.93:5146
+#EXTINF:-1 tvg-name="湖北卫视" group-title="广东电信卫视",湖北卫视
+rtp://239.77.1.174:5146
+#EXTINF:-1 tvg-name="湖北卫视" group-title="广东电信卫视",湖北卫视
+rtp://239.77.0.128:5146
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="广东电信卫视",辽宁卫视
 rtp://239.77.0.123:5146
-#EXTINF:-1 tvg-name="辽宁卫视" tvg-chno="397",辽宁卫视
-rtp://239.77.1.62:5146
-#EXTINF:-1 tvg-id="10302" tvg-name="重庆卫视" tvg-chno="398",重庆卫视
-rtp://239.77.0.182:5146
-#EXTINF:-1 tvg-name="重庆卫视" tvg-chno="399",重庆卫视
-rtp://239.77.1.210:5146
-#EXTINF:-1 tvg-name="陕西卫视" tvg-chno="400",陕西卫视
-rtp://239.77.0.68:5146
-#EXTINF:-1 tvg-name="陕西卫视" tvg-chno="401",陕西卫视
-rtp://239.77.1.54:5146
-#EXTINF:-1 tvg-id="594151286" tvg-name="青海卫视" tvg-chno="402",青海卫视
-rtp://239.253.43.125:5146
-#EXTINF:-1 tvg-name="青海卫视" tvg-chno="403",青海卫视
-rtp://239.77.1.70:5146
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-chno="404",黑龙江卫视
-rtp://239.77.0.192:5146
-#EXTINF:-1 tvg-id="6839" tvg-name="黑龙江卫视" tvg-chno="405",黑龙江卫视
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="广东电信卫视",辽宁卫视
+rtp://239.77.1.103:5146
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="广东电信卫视",辽宁卫视
+rtp://239.77.0.161:5146
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="广东电信卫视",黑龙江卫视
 rtp://239.77.0.93:5146
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-chno="406",黑龙江卫视
-rtp://239.77.1.71:5146
-#EXTINF:-1 tvg-name="东莞新闻综合" tvg-chno="407",东莞新闻综合
-rtp://239.253.43.102:5146
-#EXTINF:-1 tvg-name="东莞生活资讯" tvg-chno="408",东莞生活资讯
-rtp://239.253.43.103:5146
-#EXTINF:-1 tvg-name="中山教育" tvg-chno="409",中山教育
-rtp://239.253.43.61:5146
-#EXTINF:-1 tvg-name="中山教育" tvg-chno="410",中山教育
-rtp://239.253.43.64:5146
-#EXTINF:-1 tvg-name="中山综合" tvg-chno="411",中山综合
-rtp://239.253.43.59:5146
-#EXTINF:-1 tvg-name="中山香山文化" tvg-chno="412",中山香山文化
-rtp://239.253.43.60:5146
-#EXTINF:-1 tvg-name="云浮文旅" tvg-chno="413",云浮文旅
-rtp://239.253.43.194:5146
-#EXTINF:-1 tvg-name="云浮综合" tvg-chno="414",云浮综合
-rtp://239.253.43.195:5146
-#EXTINF:-1 tvg-name="佛山公共" tvg-chno="415",佛山公共
-rtp://239.253.43.48:5146
-#EXTINF:-1 tvg-name="佛山南海" tvg-chno="416",佛山南海
-rtp://239.253.43.49:5146
-#EXTINF:-1 tvg-name="佛山南海" tvg-chno="417",佛山南海
-rtp://239.77.0.236:5146
-#EXTINF:-1 tvg-name="佛山影视" tvg-chno="418",佛山影视
-rtp://239.253.43.51:5146
-#EXTINF:-1 tvg-name="佛山影视" tvg-chno="419",佛山影视
-rtp://239.253.43.56:5146
-#EXTINF:-1 tvg-name="佛山综合" tvg-chno="420",佛山综合
-rtp://239.253.43.52:5146
-#EXTINF:-1 tvg-name="佛山顺德" tvg-chno="421",佛山顺德
-rtp://239.253.43.50:5146
-#EXTINF:-1 tvg-name="广州影视" tvg-chno="422",广州影视
-rtp://239.253.43.68:5146
-#EXTINF:-1 tvg-name="广州影视" tvg-chno="423",广州影视
-rtp://239.253.43.73:5146
-#EXTINF:-1 tvg-name="广州新闻" tvg-chno="424",广州新闻
-rtp://239.253.43.67:5146
-#EXTINF:-1 tvg-name="广州法治" tvg-chno="425",广州法治
-rtp://239.253.43.69:5146
-#EXTINF:-1 tvg-name="广州法治" tvg-chno="426",广州法治
-rtp://239.253.43.74:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="427",广州电视课堂
-rtp://239.253.43.206:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="428",广州电视课堂
-rtp://239.253.43.207:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="429",广州电视课堂
-rtp://239.253.43.208:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="430",广州电视课堂
-rtp://239.253.43.209:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="431",广州电视课堂
-rtp://239.253.43.210:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="432",广州电视课堂
-rtp://239.253.43.211:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="433",广州电视课堂
-rtp://239.253.43.212:5146
-#EXTINF:-1 tvg-name="广州电视课堂" tvg-chno="434",广州电视课堂
-rtp://239.77.0.23:5146
-#EXTINF:-1 tvg-name="广州综合" tvg-chno="435",广州综合
-rtp://239.253.43.66:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="436",广州课堂
-rtp://239.253.43.76:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="437",广州课堂
-rtp://239.253.43.77:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="438",广州课堂
-rtp://239.253.43.78:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="439",广州课堂
-rtp://239.253.43.79:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="440",广州课堂
-rtp://239.253.43.80:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="441",广州课堂
-rtp://239.253.43.81:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="442",广州课堂
-rtp://239.253.43.89:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="443",广州课堂
-rtp://239.253.43.90:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="444",广州课堂
-rtp://239.253.43.91:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="445",广州课堂
-rtp://239.253.43.92:5146
-#EXTINF:-1 tvg-name="广州课堂" tvg-chno="446",广州课堂
-rtp://239.253.43.93:5146
-#EXTINF:-1 tvg-name="惠州1" tvg-chno="447",惠州1
-rtp://239.77.0.247:5146
-#EXTINF:-1 tvg-name="惠州1" tvg-chno="448",惠州1
-rtp://239.77.1.154:5146
-#EXTINF:-1 tvg-name="惠州2" tvg-chno="449",惠州2
-rtp://239.77.0.248:5146
-#EXTINF:-1 tvg-name="惠州2" tvg-chno="450",惠州2
-rtp://239.77.1.173:5146
-#EXTINF:-1 tvg-name="揭阳生活" tvg-chno="451",揭阳生活
-rtp://239.77.0.158:5146
-#EXTINF:-1 tvg-name="揭阳综合" tvg-chno="452",揭阳综合
-rtp://239.77.0.157:5146
-#EXTINF:-1 tvg-name="揭阳综合" tvg-chno="453",揭阳综合
-rtp://239.77.0.240:5146
-#EXTINF:-1 tvg-name="汕头文旅体育" tvg-chno="454",汕头文旅体育
-rtp://239.253.43.44:5146
-#EXTINF:-1 tvg-name="汕头文旅体育" tvg-chno="455",汕头文旅体育
-rtp://239.253.43.47:5146
-#EXTINF:-1 tvg-name="汕头文旅体育" tvg-chno="456",汕头文旅体育
-rtp://239.77.1.132:5146
-#EXTINF:-1 tvg-name="汕头经济生活" tvg-chno="457",汕头经济生活
-rtp://239.253.43.43:5146
-#EXTINF:-1 tvg-name="汕头经济生活" tvg-chno="458",汕头经济生活
-rtp://239.77.1.131:5146
-#EXTINF:-1 tvg-name="汕头综合" tvg-chno="459",汕头综合
-rtp://239.253.43.30:5146
-#EXTINF:-1 tvg-name="汕头综合" tvg-chno="460",汕头综合
-rtp://239.77.1.130:5146
-#EXTINF:-1 tvg-name="江门侨乡生活" tvg-chno="461",江门侨乡生活
-rtp://239.77.0.196:5146
-#EXTINF:-1 tvg-name="江门侨乡生活" tvg-chno="462",江门侨乡生活
-rtp://239.77.0.202:5146
-#EXTINF:-1 tvg-name="江门教育" tvg-chno="463",江门教育
-rtp://239.77.0.197:5146
-#EXTINF:-1 tvg-name="江门教育" tvg-chno="464",江门教育
-rtp://239.77.0.203:5146
-#EXTINF:-1 tvg-name="江门综合" tvg-chno="465",江门综合
-rtp://239.77.0.195:5146
-#EXTINF:-1 tvg-name="河源公共" tvg-chno="466",河源公共
-rtp://239.253.43.216:5146
-#EXTINF:-1 tvg-name="河源综合" tvg-chno="467",河源综合
-rtp://239.253.43.215:5146
-#EXTINF:-1 tvg-name="深圳DV生活" tvg-chno="468",深圳DV生活
-rtp://239.77.1.245:5146
-#EXTINF:-1 tvg-name="深圳东部" tvg-chno="469",深圳东部
-rtp://239.77.1.224:5146
-#EXTINF:-1 tvg-name="深圳众创TV" tvg-chno="470",深圳众创TV
-rtp://239.77.1.247:5146
-#EXTINF:-1 tvg-name="深圳体育健康" tvg-chno="471",深圳体育健康
-rtp://239.77.1.165:5146
-#EXTINF:-1 tvg-name="深圳公共" tvg-chno="472",深圳公共
-rtp://239.77.1.126:5146
-#EXTINF:-1 tvg-name="深圳公共" tvg-chno="473",深圳公共
-rtp://239.77.1.178:5146
-#EXTINF:-1 tvg-name="深圳娱乐" tvg-chno="474",深圳娱乐
-rtp://239.77.1.243:5146
-#EXTINF:-1 tvg-name="深圳宜和购物" tvg-chno="475",深圳宜和购物
-rtp://239.77.1.39:5146
-#EXTINF:-1 tvg-name="深圳宝安" tvg-chno="476",深圳宝安
-rtp://239.77.1.67:5146
-#EXTINF:-1 tvg-name="深圳宝安第一课" tvg-chno="477",深圳宝安第一课
-rtp://239.77.1.225:5146
-#EXTINF:-1 tvg-name="深圳移动电视" tvg-chno="478",深圳移动电视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="广东电信卫视",黑龙江卫视
+rtp://239.77.1.6:5146
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="广东电信卫视",黑龙江卫视
+rtp://239.77.1.179:5146
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="广东电信卫视",黑龙江卫视
+rtp://239.77.0.124:5146
+#EXTINF:-1 tvg-name="贵州卫视" group-title="广东电信卫视",贵州卫视
+rtp://239.77.0.230:5146
+#EXTINF:-1 tvg-name="贵州卫视" group-title="广东电信卫视",贵州卫视
+rtp://239.77.1.221:5146
+#EXTINF:-1 tvg-name="四川卫视" group-title="广东电信卫视",四川卫视
+rtp://239.77.0.11:5146
+#EXTINF:-1 tvg-name="四川卫视" group-title="广东电信卫视",四川卫视
+rtp://239.77.1.215:5146
+#EXTINF:-1 tvg-name="四川卫视" group-title="广东电信卫视",四川卫视
+rtp://239.77.0.163:5146
+#EXTINF:-1 tvg-name="四川卫视" group-title="广东电信卫视",四川卫视
+rtp://239.77.0.159:5146
+#EXTINF:-1 tvg-name="河南卫视" group-title="广东电信卫视",河南卫视
+rtp://239.77.0.17:5146
+#EXTINF:-1 tvg-name="河南卫视" group-title="广东电信卫视",河南卫视
+rtp://239.77.1.229:5146
+#EXTINF:-1 tvg-name="云南卫视" group-title="广东电信卫视",云南卫视
+rtp://239.253.43.100:5146
+#EXTINF:-1 tvg-name="云南卫视" group-title="广东电信卫视",云南卫视
+rtp://239.253.43.37:5146
+#EXTINF:-1 tvg-name="重庆卫视" group-title="广东电信卫视",重庆卫视
+rtp://239.77.0.182:5146
+#EXTINF:-1 tvg-name="重庆卫视" group-title="广东电信卫视",重庆卫视
+rtp://239.77.1.162:5146
+#EXTINF:-1 tvg-name="河北卫视" group-title="广东电信卫视",河北卫视
+rtp://239.77.0.148:5146
+#EXTINF:-1 tvg-name="河北卫视" group-title="广东电信卫视",河北卫视
+rtp://239.77.1.214:5146
+#EXTINF:-1 tvg-name="东南卫视" group-title="广东电信卫视",东南卫视
+rtp://239.77.0.146:5146
+#EXTINF:-1 tvg-name="东南卫视" group-title="广东电信卫视",东南卫视
+rtp://239.77.1.104:5146
+#EXTINF:-1 tvg-name="广西卫视" group-title="广东电信卫视",广西卫视
+rtp://239.77.0.139:5146
+#EXTINF:-1 tvg-name="广西卫视" group-title="广东电信卫视",广西卫视
+rtp://239.253.43.36:5146
+#EXTINF:-1 tvg-name="吉林卫视" group-title="广东电信卫视",吉林卫视
+rtp://239.77.0.150:5146
+#EXTINF:-1 tvg-name="吉林卫视" group-title="广东电信卫视",吉林卫视
+rtp://239.77.1.111:5146
+#EXTINF:-1 tvg-name="陕西卫视" group-title="广东电信卫视",陕西卫视
+rtp://239.77.0.68:5146
+#EXTINF:-1 tvg-name="陕西卫视" group-title="广东电信卫视",陕西卫视
+rtp://239.77.0.13:5146
+#EXTINF:-1 tvg-name="山西卫视" group-title="广东电信卫视",山西卫视
+rtp://239.77.0.69:5146
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="广东电信卫视",内蒙古卫视
+rtp://239.77.0.70:5146
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="广东电信卫视",内蒙古卫视
+rtp://239.77.1.55:5146
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="广东电信卫视",内蒙古卫视
+rtp://239.77.0.16:5146
+#EXTINF:-1 tvg-name="青海卫视" group-title="广东电信卫视",青海卫视
+rtp://239.253.43.125:5146
+#EXTINF:-1 tvg-name="海南卫视" group-title="广东电信卫视",海南卫视
+rtp://239.253.43.101:5146
+#EXTINF:-1 tvg-name="海南卫视" group-title="广东电信卫视",海南卫视
+rtp://239.253.43.35:5146
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="广东电信卫视",宁夏卫视
+rtp://239.77.0.49:5146
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="广东电信卫视",宁夏卫视
+rtp://239.77.0.73:5146
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="广东电信卫视",宁夏卫视
+rtp://239.77.1.28:5146
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="广东电信卫视",宁夏卫视
+rtp://239.77.1.246:5146
+#EXTINF:-1 tvg-name="西藏卫视" group-title="广东电信卫视",西藏卫视
+rtp://239.77.0.46:5146
+#EXTINF:-1 tvg-name="西藏卫视" group-title="广东电信卫视",西藏卫视
+rtp://239.77.0.74:5146
+#EXTINF:-1 tvg-name="西藏卫视" group-title="广东电信卫视",西藏卫视
+rtp://239.77.1.26:5146
+#EXTINF:-1 tvg-name="新疆卫视" group-title="广东电信卫视",新疆卫视
+rtp://239.77.0.47:5146
+#EXTINF:-1 tvg-name="新疆卫视" group-title="广东电信卫视",新疆卫视
+rtp://239.77.0.75:5146
+#EXTINF:-1 tvg-name="新疆卫视" group-title="广东电信卫视",新疆卫视
+rtp://239.253.43.202:5146
+#EXTINF:-1 tvg-name="新疆卫视" group-title="广东电信卫视",新疆卫视
+rtp://239.77.1.25:5146
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="广东电信卫视",甘肃卫视
+rtp://239.77.0.189:5146
+#EXTINF:-1 tvg-name="兵团卫视" group-title="广东电信卫视",兵团卫视
+rtp://239.77.0.48:5146
+#EXTINF:-1 tvg-name="兵团卫视" group-title="广东电信卫视",兵团卫视
+rtp://239.77.0.77:5146
+#EXTINF:-1 tvg-name="兵团卫视" group-title="广东电信卫视",兵团卫视
+rtp://239.77.1.29:5146
+#EXTINF:-1 tvg-name="厦门卫视" group-title="广东电信卫视",厦门卫视
+rtp://239.77.0.96:5146
+#EXTINF:-1 tvg-name="三沙卫视" group-title="广东电信卫视",三沙卫视
+rtp://239.253.43.113:5146
+#EXTINF:-1 tvg-name="三沙卫视" group-title="广东电信卫视",三沙卫视
+rtp://239.77.1.117:5146
+#EXTINF:-1 tvg-name="延边卫视" group-title="广东电信卫视",吉林延边卫视
+rtp://239.77.0.10:5146
+#EXTINF:-1 tvg-name="延边卫视" group-title="广东电信卫视",延边卫视
+rtp://239.77.1.99:5146
+
+#EXTINF:-1 tvg-name="深圳卫视" group-title="广东电信地方台",深圳卫视
+rtp://239.77.0.130:5146
+#EXTINF:-1 tvg-name="深圳卫视" group-title="广东电信地方台",深圳卫视
+rtp://239.77.0.9:5146
+#EXTINF:-1 tvg-name="深圳卫视" group-title="广东电信地方台",深圳卫视
+rtp://239.77.1.3:5146
+#EXTINF:-1 tvg-name="深圳卫视" group-title="广东电信地方台",深圳卫视
+rtp://239.77.1.107:5146
+#EXTINF:-1 tvg-name="深圳卫视" group-title="广东电信地方台",深圳卫视
+rtp://239.77.1.189:5146
+#EXTINF:-1 tvg-name="深圳卫视" group-title="广东电信地方台",深圳卫视
+rtp://239.77.1.148:5146
+#EXTINF:-1 tvg-name="深圳卫视时移专用(深圳卫视)" group-title="广东电信地方台",深圳卫视
+rtp://239.77.0.92:5146
+#EXTINF:-1 tvg-name="深圳都市频道" group-title="广东电信地方台",深圳都市频道
+rtp://239.77.1.176:5146
+#EXTINF:-1 tvg-name="深圳都市频道" group-title="广东电信地方台",深圳都市频道
+rtp://239.77.1.124:5146
+#EXTINF:-1 tvg-name="深圳电视剧频道" group-title="广东电信地方台",深圳电视剧频道
+rtp://239.77.1.177:5146
+#EXTINF:-1 tvg-name="深圳电视剧频道" group-title="广东电信地方台",深圳电视剧频道
+rtp://239.77.1.125:5146
+#EXTINF:-1 tvg-name="深圳财经生活" group-title="广东电信地方台",深圳财经生活
+rtp://239.77.1.242:5146
+#EXTINF:-1 tvg-name="深圳体育健康" group-title="广东电信地方台",深圳体育健康
+rtp://239.77.1.128:5146
+#EXTINF:-1 tvg-name="深圳体育健康" group-title="广东电信地方台",深圳体育健康
+rtp://239.77.1.140:5146
+#EXTINF:-1 tvg-name="深圳少儿频道" group-title="广东电信地方台",深圳少儿频道
+rtp://239.77.1.244:5146
+#EXTINF:-1 tvg-name="深圳龙岗频道" group-title="广东电信地方台",深圳龙岗频道
+rtp://239.77.1.223:5146
+#EXTINF:-1 tvg-name="深圳移动电视" group-title="广东电信地方台",深圳移动电视
 rtp://239.77.1.175:5146
-#EXTINF:-1 tvg-name="清远文旅生活" tvg-chno="479",清远文旅生活
-rtp://239.253.43.32:5146
-#EXTINF:-1 tvg-name="清远文旅生活" tvg-chno="480",清远文旅生活
-rtp://239.253.43.34:5146
-#EXTINF:-1 tvg-name="清远新闻综合" tvg-chno="481",清远新闻综合
-rtp://239.253.43.31:5146
-#EXTINF:-1 tvg-name="湛江公共" tvg-chno="482",湛江公共
-rtp://239.77.0.121:5146
-#EXTINF:-1 tvg-name="湛江新闻综合" tvg-chno="483",湛江新闻综合
-rtp://239.77.0.120:5146
-#EXTINF:-1 tvg-name="珠海1" tvg-chno="484",珠海1
-rtp://239.77.1.230:5146
-#EXTINF:-1 tvg-name="珠海2" tvg-chno="485",珠海2
-rtp://239.77.0.154:5146
-#EXTINF:-1 tvg-name="珠海2" tvg-chno="486",珠海2
-rtp://239.77.1.231:5146
-#EXTINF:-1 tvg-name="肇庆生活服务" tvg-chno="487",肇庆生活服务
-rtp://239.253.43.4:5146
-#EXTINF:-1 tvg-name="肇庆综合" tvg-chno="488",肇庆综合
-rtp://239.253.43.3:5146
-#EXTINF:-1 tvg-name="茂名文化生活" tvg-chno="489",茂名文化生活
-rtp://239.77.0.205:5146
-#EXTINF:-1 tvg-name="茂名综合" tvg-chno="490",茂名综合
-rtp://239.77.0.204:5146
-#EXTINF:-1 tvg-name="韶关新闻综合" tvg-chno="491",韶关新闻综合
-rtp://239.77.0.116:5146
-#EXTINF:-1 tvg-name="韶关绿色生活" tvg-chno="492",韶关绿色生活
-rtp://239.77.0.118:5146
-#EXTINF:-1 tvg-id="11898" tvg-name="CETV-1" tvg-chno="493",CETV-1
-rtp://239.77.0.200:5146
-#EXTINF:-1 tvg-name="CETV1" tvg-chno="494",CETV1
-rtp://239.77.0.82:5146
-#EXTINF:-1 tvg-name="CETV1" tvg-chno="495",CETV1
-rtp://239.77.1.46:5146
-#EXTINF:-1 tvg-id="10001262" tvg-name="CETV2" tvg-chno="496",CETV2
-rtp://239.77.0.28:5146
-#EXTINF:-1 tvg-name="CETV2" tvg-chno="497",CETV2
-rtp://239.77.1.69:5146
-#EXTINF:-1 tvg-id="582786018" tvg-name="CETV4" tvg-chno="498",CETV4
-rtp://239.253.43.114:5146
-#EXTINF:-1 tvg-name="CETV4" tvg-chno="499",CETV4
-rtp://239.77.0.29:5146
-#EXTINF:-1 tvg-name="CETV4" tvg-chno="500",CETV4
-rtp://239.77.1.200:5146
-#EXTINF:-1 tvg-name="CETV4" tvg-chno="501",CETV4
-rtp://239.77.1.68:5146
-#EXTINF:-1 tvg-name="DOXTV" tvg-chno="502",DOXTV
-rtp://239.77.1.155:5146
-#EXTINF:-1 tvg-name="EBU" tvg-chno="503",EBU
-rtp://239.253.43.165:5146
-#EXTINF:-1 tvg-name="EETV生态环境" tvg-chno="504",EETV生态环境
-rtp://239.253.43.42:5146
-#EXTINF:-1 tvg-name="EETV生态环境" tvg-chno="505",EETV生态环境
-rtp://239.77.1.201:5146
-#EXTINF:-1 tvg-name="IPTV3+" tvg-chno="506",IPTV3+
-rtp://239.77.1.78:5146
-#EXTINF:-1 tvg-name="IPTV5+" tvg-chno="507",IPTV5+
-rtp://239.77.1.77:5146
-#EXTINF:-1 tvg-name="IPTV央视精品1" tvg-chno="508",IPTV央视精品1
-rtp://239.77.1.75:5146
-#EXTINF:-1 tvg-name="IPTV央视精品2" tvg-chno="509",IPTV央视精品2
-rtp://239.77.1.63:5146
-#EXTINF:-1 tvg-name="IPTV央视精品3" tvg-chno="510",IPTV央视精品3
-rtp://239.77.1.64:5146
-#EXTINF:-1 tvg-name="IPTV央视精品4" tvg-chno="511",IPTV央视精品4
-rtp://239.77.1.56:5146
-#EXTINF:-1 tvg-name="IPTV少儿动画" tvg-chno="512",IPTV少儿动画
-rtp://239.77.1.91:5146
-#EXTINF:-1 tvg-id="5522" tvg-name="IPTV少儿动画" tvg-chno="513",少儿动画
-rtp://239.77.0.109:5146
-#EXTINF:-1 tvg-name="IPTV影视推荐" tvg-chno="514",IPTV影视推荐
-rtp://239.77.0.193:5146
-#EXTINF:-1 tvg-name="IPTV影视推荐" tvg-chno="515",IPTV影视推荐
-rtp://239.77.0.237:5146
-#EXTINF:-1 tvg-name="IPTV影视推荐" tvg-chno="516",IPTV影视推荐
-rtp://239.77.1.188:5146
-#EXTINF:-1 tvg-id="6243" tvg-name="IPTV收视指南" tvg-chno="517",收视指南
-rtp://239.77.0.111:5146
-#EXTINF:-1 tvg-id="5859" tvg-name="IPTV法治" tvg-chno="518",IPTV法治
-rtp://239.77.0.102:5146
-#EXTINF:-1 tvg-name="IPTV法治" tvg-chno="519",IPTV法治
-rtp://239.77.1.86:5146
-#EXTINF:-1 tvg-name="IPTV热播剧场" tvg-chno="520",IPTV热播剧场
-rtp://239.77.1.90:5146
-#EXTINF:-1 tvg-id="6162" tvg-name="IPTV热播剧场" tvg-chno="521",热播剧场
-rtp://239.77.0.106:5146
-#EXTINF:-1 tvg-id="5526" tvg-name="IPTV爱体育" tvg-chno="522",爱体育
-rtp://239.77.0.108:5146
-#EXTINF:-1 tvg-name="IPTV爱大剧" tvg-chno="523",IPTV8+
-rtp://239.77.1.82:5146
-#EXTINF:-1 tvg-id="5521" tvg-name="IPTV爱大剧" tvg-chno="524",爱大剧
-rtp://239.77.0.105:5146
-#EXTINF:-1 tvg-id="5525" tvg-name="IPTV爱电影" tvg-chno="525",爱电影
-rtp://239.77.0.103:5146
-#EXTINF:-1 tvg-id="5527" tvg-name="IPTV爱综艺" tvg-chno="526",爱综艺
-rtp://239.77.0.107:5146
-#EXTINF:-1 tvg-id="5858" tvg-name="IPTV相声小品" tvg-chno="527",IPTV相声小品
-rtp://239.77.0.100:5146
-#EXTINF:-1 tvg-name="IPTV相声小品" tvg-chno="528",IPTV相声小品
-rtp://239.77.1.84:5146
-#EXTINF:-1 tvg-name="IPTV经典电影" tvg-chno="529",IPTV经典电影
-rtp://239.77.1.89:5146
-#EXTINF:-1 tvg-id="6161" tvg-name="IPTV经典电影" tvg-chno="530",经典电影
-rtp://239.77.0.104:5146
-#EXTINF:-1 tvg-id="5860" tvg-name="IPTV谍战剧场" tvg-chno="531",IPTV谍战剧场
-rtp://239.77.0.99:5146
-#EXTINF:-1 tvg-name="IPTV谍战剧场" tvg-chno="532",IPTV谍战剧场
-rtp://239.77.1.83:5146
-#EXTINF:-1 tvg-id="5861" tvg-name="IPTV野外" tvg-chno="533",IPTV野外
-rtp://239.77.0.101:5146
-#EXTINF:-1 tvg-name="IPTV野外" tvg-chno="534",IPTV野外
-rtp://239.77.1.85:5146
-#EXTINF:-1 tvg-name="IPTV魅力时尚" tvg-chno="535",IPTV魅力时尚
-rtp://239.77.1.88:5146
-#EXTINF:-1 tvg-id="5523" tvg-name="IPTV魅力时尚" tvg-chno="536",魅力时尚
-rtp://239.77.0.110:5146
-#EXTINF:-1 tvg-id="11006" tvg-name="PPTV-1" tvg-chno="537",PPTV-1
-rtp://239.77.1.183:5146
-#EXTINF:-1 tvg-id="11003" tvg-name="PPTV-2" tvg-chno="538",PPTV-2
-rtp://239.77.1.184:5146
-#EXTINF:-1 tvg-id="11002" tvg-name="PPTV-3" tvg-chno="539",PPTV-3
-rtp://239.77.1.185:5146
-#EXTINF:-1 tvg-id="11001" tvg-name="PPTV-4" tvg-chno="540",PPTV-4
-rtp://239.77.1.186:5146
-#EXTINF:-1 tvg-name="上海纪实人文" tvg-chno="541",上海纪实人文
-rtp://239.77.0.147:5146
-#EXTINF:-1 tvg-name="上海纪实人文" tvg-chno="542",上海纪实人文
-rtp://239.77.1.216:5146
-#EXTINF:-1 tvg-name="中华特产" tvg-chno="543",中华特产
-rtp://239.77.1.204:5146
-#EXTINF:-1 tvg-name="中国交通" tvg-chno="544",中国交通
-rtp://239.77.1.249:5146
-#EXTINF:-1 tvg-name="中国天气" tvg-chno="545",中国天气
-rtp://239.77.1.143:5146
-#EXTINF:-1 tvg-name="中央新影中学生" tvg-chno="546",中央新影中学生
-rtp://239.77.0.223:5146
-#EXTINF:-1 tvg-name="九合一" tvg-chno="547",九合一
-rtp://239.77.1.234:5146
-#EXTINF:-1 tvg-id="10818" tvg-name="九频同播频道" tvg-chno="548",九频同播频道
-rtp://239.0.10.115:5115
-#EXTINF:-1 tvg-name="书画" tvg-chno="549",书画
-rtp://239.77.1.115:5146
-#EXTINF:-1 tvg-name="优优宝贝" tvg-chno="550",优优宝贝
-rtp://239.253.43.39:5146
-#EXTINF:-1 tvg-name="优优宝贝" tvg-chno="551",优优宝贝
-rtp://239.77.1.193:5146
-#EXTINF:-1 tvg-id="11935" tvg-name="优漫卡通" tvg-chno="552",优漫卡通
-rtp://239.77.0.222:5146
-#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-chno="553",北京KAKU少儿
-rtp://239.77.1.50:5146
-#EXTINF:-1 tvg-name="北京纪实科教" tvg-chno="554",北京纪实科教
-rtp://239.77.0.184:5146
-#EXTINF:-1 tvg-name="北京纪实科教" tvg-chno="555",北京纪实科教
-rtp://239.77.1.110:5146
-#EXTINF:-1 tvg-id="5838" tvg-name="卡酷动画" tvg-chno="556",卡酷少儿
+#EXTINF:-1 tvg-name="深圳宜和购物" group-title="广东电信地方台",深圳宜和购物
+rtp://239.77.1.87:5146
+#EXTINF:-1 tvg-name="广州综合" group-title="广东电信地方台",广州综合
+rtp://239.253.43.71:5146
+#EXTINF:-1 tvg-name="广州新闻" group-title="广东电信地方台",广州新闻
+rtp://239.253.43.72:5146
+#EXTINF:-1 tvg-name="韶关新闻综合" group-title="广东电信地方台",韶关新闻综合
+rtp://239.77.0.117:5146
+#EXTINF:-1 tvg-name="湛江新闻综合" group-title="广东电信地方台",湛江新闻综合
+rtp://239.77.0.141:5146
+#EXTINF:-1 tvg-name="湛江公共" group-title="广东电信地方台",湛江公共
+rtp://239.77.0.140:5146
+#EXTINF:-1 tvg-name="揭阳综合" group-title="广东电信地方台",揭阳综合
+rtp://239.77.0.229:5146
+#EXTINF:-1 tvg-name="揭阳生活" group-title="广东电信地方台",揭阳生活
+rtp://239.77.0.251:5146
+#EXTINF:-1 tvg-name="汕尾新闻综合" group-title="广东电信地方台",汕尾新闻综合
+rtp://239.77.0.25:5146
+#EXTINF:-1 tvg-name="汕尾文化生活" group-title="广东电信地方台",汕尾文化生活
+rtp://239.77.0.187:5146
+#EXTINF:-1 tvg-name="江门综合" group-title="广东电信地方台",江门综合
+rtp://239.77.0.201:5146
+#EXTINF:-1 tvg-name="HZTV-1" group-title="广东电信地方台"惠州1
+rtp://239.77.1.232:5146
+#EXTINF:-1 tvg-name="HZTV-2" group-title="广东电信地方台",惠州2
+rtp://239.77.1.233:5146
+#EXTINF:-1 tvg-name="珠海" group-title="广东电信地方台",珠海
+rtp://239.77.0.155:5146
+#EXTINF:-1 tvg-name="肇庆综合" group-title="广东电信地方台",肇庆综合
+rtp://239.253.43.1:5146
+#EXTINF:-1 tvg-name="肇庆生活服务" group-title="广东电信地方台",肇庆生活服务
+rtp://239.253.43.2:5146
+#EXTINF:-1 tvg-name="河源综合" group-title="广东电信地方台",河源综合
+rtp://239.253.43.213:5146
+#EXTINF:-1 tvg-name="河源公共" group-title="广东电信地方台",河源公共
+rtp://239.253.43.214:5146
+#EXTINF:-1 tvg-name="清远新闻综合" group-title="广东电信地方台",清远新闻综合
+rtp://239.253.43.33:5146
+#EXTINF:-1 tvg-name="云浮综合" group-title="广东电信地方台",云浮综合
+rtp://239.77.0.253:5146
+#EXTINF:-1 tvg-name="云浮文旅" group-title="广东电信地方台",云浮文旅
+rtp://239.77.0.254:5146
+#EXTINF:-1 tvg-name="茂名综合" group-title="广东电信地方台",茂名综合
+rtp://239.77.0.206:5146
+#EXTINF:-1 tvg-name="茂名公共" group-title="广东电信地方台",茂名公共
+rtp://239.77.0.207:5146
+#EXTINF:-1 tvg-name="汕头综合" group-title="广东电信地方台",汕头综合
+rtp://239.253.43.45:5146
+#EXTINF:-1 tvg-name="汕头经济生活" group-title="广东电信地方台",汕头经济生活
+rtp://239.253.43.46:5146
+#EXTINF:-1 tvg-name="佛山公共" group-title="广东电信地方台",佛山公共
+rtp://239.253.43.53:5146
+#EXTINF:-1 tvg-name="佛山南海" group-title="广东电信地方台",佛山南海
+rtp://239.77.0.236:5146
+#EXTINF:-1 tvg-name="佛山南海" group-title="广东电信地方台",佛山南海
+rtp://239.253.43.54:5146
+#EXTINF:-1 tvg-name="佛山顺德" group-title="广东电信地方台",佛山顺德
+rtp://239.253.43.55:5146
+#EXTINF:-1 tvg-name="佛山综合" group-title="广东电信地方台",佛山综合
+rtp://239.253.43.57:5146
+#EXTINF:-1 tvg-name="东莞新闻综合" group-title="广东电信地方台",东莞新闻综合
+rtp://239.253.43.104:5146
+#EXTINF:-1 tvg-name="东莞生活资讯" group-title="广东电信地方台",东莞生活资讯
+rtp://239.253.43.105:5146
+#EXTINF:-1 tvg-name="中山综合" group-title="广东电信地方台",中山综合
+rtp://239.253.43.62:5146
+#EXTINF:-1 tvg-name="香山文化" group-title="广东电信地方台",香山文化
+rtp://239.253.43.63:5146
+#EXTINF:-1 tvg-name="潮州综合" group-title="广东电信地方台",潮州综合
+rtp://239.253.43.70:5146
+#EXTINF:-1 tvg-name="潮州民生" group-title="广东电信地方台",潮州民生
+rtp://239.253.43.75:5146
+#EXTINF:-1 tvg-name="梅州综合" group-title="广东电信地方台",梅州综合
+rtp://239.253.43.123:5146
+#EXTINF:-1 tvg-name="客家生活" group-title="广东电信地方台",客家生活
+rtp://239.253.43.124:5146
+#EXTINF:-1 tvg-name="阳江-1" group-title="广东电信地方台",阳江1
+rtp://239.253.43.82:5146
+#EXTINF:-1 tvg-name="阳江-2" group-title="广东电信地方台",阳江2
+rtp://239.253.43.83:5146
+
+#EXTINF:-1 tvg-name="睛彩" group-title="广东电信数字",睛彩青少
+rtp://239.77.1.22:5146
+#EXTINF:-1 tvg-name="睛彩" group-title="广东电信数字",睛彩广场舞
+rtp://239.77.1.23:5146
+#EXTINF:-1 tvg-name="睛彩" group-title="广东电信数字",睛彩竞技
+rtp://239.77.1.20:5146
+#EXTINF:-1 tvg-name="睛彩" group-title="广东电信数字",睛彩篮球
+rtp://239.77.1.21:5146
+#EXTINF:-1 tvg-name="卡酷动画" group-title="广东电信数字",卡酷动画
 rtp://239.77.0.79:5146
-#EXTINF:-1 tvg-name="哈哈炫动" tvg-chno="557",哈哈炫动
-rtp://239.77.0.81:5146
-#EXTINF:-1 tvg-name="哈哈炫动" tvg-chno="558",哈哈炫动
-rtp://239.77.1.139:5146
-#EXTINF:-1 tvg-name="四合一" tvg-chno="559",四合一
-rtp://239.77.1.192:5146
-#EXTINF:-1 tvg-name="四合一" tvg-chno="560",四合一
-rtp://239.77.1.209:5146
-#EXTINF:-1 tvg-name="四海钓鱼" tvg-chno="561",四海钓鱼
-rtp://239.77.1.137:5146
-#EXTINF:-1 tvg-id="11939" tvg-name="国学" tvg-chno="562",国学
-rtp://239.77.0.226:5146
-#EXTINF:-1 tvg-name="国学" tvg-chno="563",国学
-rtp://239.77.1.105:5146
-#EXTINF:-1 tvg-id="486705741" tvg-name="天元围棋" tvg-chno="564",天元围棋
-rtp://239.253.43.98:5146
-#EXTINF:-1 tvg-name="天翼" tvg-chno="565",天翼
-rtp://239.77.1.220:5146
-#EXTINF:-1 tvg-name="天翼" tvg-chno="566",天翼
-rtp://239.77.1.226:5146
-#EXTINF:-1 tvg-name="天翼" tvg-chno="567",天翼
-rtp://239.77.1.240:5146
-#EXTINF:-1 tvg-name="学而思网校" tvg-chno="568",学而思网校
-rtp://239.253.43.239:5146
-#EXTINF:-1 tvg-name="学而思网校" tvg-chno="569",学而思网校
-rtp://239.77.0.235:5146
-#EXTINF:-1 tvg-name="学而思网校" tvg-chno="570",学而思网校
-rtp://239.77.1.187:5146
-#EXTINF:-1 tvg-name="家政" tvg-chno="571",家政
-rtp://239.253.43.58:5146
-#EXTINF:-1 tvg-name="家政" tvg-chno="572",家政
-rtp://239.77.1.135:5146
-#EXTINF:-1 tvg-id="6147" tvg-name="山东教育" tvg-chno="573",山东教育
-rtp://239.77.0.83:5146
-#EXTINF:-1 tvg-name="山西彩民在线" tvg-chno="574",山西彩民在线
-rtp://239.77.0.214:5146
-#EXTINF:-1 tvg-name="徐闻综合" tvg-chno="575",徐闻综合
-rtp://239.253.43.112:5146
-#EXTINF:-1 tvg-id="10001186" tvg-name="快乐垂钓" tvg-chno="576",快乐垂钓
-rtp://239.77.0.145:5146
-#EXTINF:-1 tvg-name="新动漫" tvg-chno="577",新动漫
-rtp://239.77.1.136:5146
-#EXTINF:-1 tvg-name="无台标" tvg-chno="578",无台标
-rtp://239.253.43.169:5146
-#EXTINF:-1 tvg-name="求索动物" tvg-chno="579",求索动物
-rtp://239.77.0.239:5146
-#EXTINF:-1 tvg-name="求索生活" tvg-chno="580",求索生活
-rtp://239.77.0.243:5146
-#EXTINF:-1 tvg-id="448464249" tvg-name="求索纪录" tvg-chno="581",求索纪录
-rtp://239.77.0.21:5146
-#EXTINF:-1 tvg-name="江苏优漫卡通" tvg-chno="582",江苏优漫卡通
-rtp://239.77.1.79:5146
-#EXTINF:-1 tvg-name="江苏财富天下" tvg-chno="583",江苏财富天下
-rtp://239.77.1.81:5146
-#EXTINF:-1 tvg-name="江苏靓妆" tvg-chno="584",江苏靓妆
-rtp://239.77.1.118:5146
-#EXTINF:-1 tvg-id="11923" tvg-name="汽摩" tvg-chno="585",汽摩
-rtp://239.77.0.209:5146
-#EXTINF:-1 tvg-name="汽摩" tvg-chno="586",重庆汽摩
-rtp://239.77.1.205:5146
-#EXTINF:-1 tvg-name="河南文物宝库" tvg-chno="587",河南文物宝库
-rtp://239.77.0.227:5146
-#EXTINF:-1 tvg-name="河南文物宝库" tvg-chno="588",河南文物宝库
-rtp://239.77.1.101:5146
-#EXTINF:-1 tvg-name="河南梨园" tvg-chno="589",河南梨园
-rtp://239.77.0.210:5146
-#EXTINF:-1 tvg-name="河南梨园" tvg-chno="590",河南梨园
-rtp://239.77.1.100:5146
-#EXTINF:-1 tvg-name="河南武术世界" tvg-chno="591",河南武术世界
-rtp://239.77.0.216:5146
-#EXTINF:-1 tvg-name="测试" tvg-chno="592",测试
-rtp://239.77.1.134:5146
-#EXTINF:-1 tvg-name="游戏竞技" tvg-chno="593",游戏竞技
-rtp://239.77.0.211:5146
-#EXTINF:-1 tvg-name="湖南先锋乒羽" tvg-chno="594",湖南先锋乒羽
-rtp://239.77.1.208:5146
-#EXTINF:-1 tvg-name="湖南快乐垂钓" tvg-chno="595",湖南快乐垂钓
-rtp://239.77.1.119:5146
-#EXTINF:-1 tvg-name="湖南茶" tvg-chno="596",湖南茶
-rtp://239.77.1.207:5146
-#EXTINF:-1 tvg-name="熊猫" tvg-chno="597",熊猫
-rtp://239.77.0.151:5146
-#EXTINF:-1 tvg-name="环球奇观" tvg-chno="598",环球奇观
-rtp://239.253.43.126:5146
-#EXTINF:-1 tvg-name="环球奇观" tvg-chno="599",环球奇观
-rtp://239.77.0.224:5146
-#EXTINF:-1 tvg-name="环球奇观" tvg-chno="600",环球奇观
-rtp://239.77.1.198:5146
-#EXTINF:-1 tvg-name="环球旅行" tvg-chno="601",环球旅行
-rtp://239.77.1.202:5146
-#EXTINF:-1 tvg-id="584365075" tvg-name="百视通体育直播室1" tvg-chno="602",百视通体育直播室1
-rtp://239.253.43.115:5146
-#EXTINF:-1 tvg-id="580568511" tvg-name="百视通体育直播室4" tvg-chno="603",百视通体育直播室4
-rtp://239.253.43.116:5146
-#EXTINF:-1 tvg-id="580568510" tvg-name="百视通体育直播室5" tvg-chno="604",百视通体育直播室5
-rtp://239.253.43.117:5146
-#EXTINF:-1 tvg-id="580568329" tvg-name="百视通体育直播室6" tvg-chno="605",百视通体育直播室6
-rtp://239.253.43.118:5146
-#EXTINF:-1 tvg-id="580568335" tvg-name="百视通体育直播室7" tvg-chno="606",百视通体育直播室7
-rtp://239.253.43.119:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="607",百视通广告
-rtp://239.253.43.153:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="608",百视通广告
-rtp://239.253.43.154:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="609",百视通广告
-rtp://239.253.43.155:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="610",百视通广告
-rtp://239.253.43.157:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="611",百视通广告
-rtp://239.253.43.158:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="612",百视通广告
-rtp://239.253.43.160:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="613",百视通广告
-rtp://239.253.43.162:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="614",百视通广告
-rtp://239.253.43.163:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="615",百视通广告
-rtp://239.253.43.217:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="616",百视通广告
-rtp://239.253.43.244:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="617",百视通广告
-rtp://239.253.43.246:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="618",百视通广告
-rtp://239.253.43.247:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="619",百视通广告
-rtp://239.253.43.84:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="620",百视通广告
-rtp://239.253.43.85:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="621",百视通广告
-rtp://239.253.43.87:5146
-#EXTINF:-1 tvg-name="百视通广告" tvg-chno="622",百视通广告
-rtp://239.253.43.88:5146
-#EXTINF:-1 tvg-name="百视通超级体育" tvg-chno="623",百视通超级体育
-rtp://239.253.43.156:5146
-#EXTINF:-1 tvg-name="百视通超级体育" tvg-chno="624",百视通超级体育
-rtp://239.253.43.86:5146
-#EXTINF:-1 tvg-name="粤TV极K影视" tvg-chno="625",粤TV极K影视
-rtp://239.253.43.218:5146
-#EXTINF:-1 tvg-name="粤TV极K精选" tvg-chno="626",粤TV极K精选
-rtp://239.77.0.231:5146
-#EXTINF:-1 tvg-name="粤课堂" tvg-chno="627",粤课堂
-rtp://239.253.43.197:5146
-#EXTINF:-1 tvg-name="粤课堂" tvg-chno="628",粤课堂
-rtp://239.253.43.198:5146
-#EXTINF:-1 tvg-name="粤课堂" tvg-chno="629",粤课堂
-rtp://239.253.43.199:5146
-#EXTINF:-1 tvg-name="粤课堂" tvg-chno="630",粤课堂
-rtp://239.253.43.203:5146
-#EXTINF:-1 tvg-name="粤课堂" tvg-chno="631",粤课堂
-rtp://239.253.43.204:5146
-#EXTINF:-1 tvg-name="粤课堂" tvg-chno="632",粤课堂
-rtp://239.253.43.205:5146
-#EXTINF:-1 tvg-name="精选" tvg-chno="633",精选
-rtp://239.77.0.186:5146
-#EXTINF:-1 tvg-id="11317" tvg-name="精选频道2" tvg-chno="634",精选频道2
-rtp://239.77.0.185:5146
-#EXTINF:-1 tvg-name="网络棋牌" tvg-chno="635",网络棋牌
-rtp://239.253.43.38:5146
-#EXTINF:-1 tvg-name="聚鲨环球精选" tvg-chno="636",聚鲨环球精选
-rtp://239.77.0.156:5146
-#EXTINF:-1 tvg-name="聚鲨环球精选" tvg-chno="637",聚鲨环球精选
-rtp://239.77.0.234:5146
-#EXTINF:-1 tvg-name="茶" tvg-chno="638",湖南茶
-rtp://239.77.0.15:5146
-#EXTINF:-1 tvg-name="财富天下" tvg-chno="639",江苏财富天下
-rtp://239.77.0.113:5146
-#EXTINF:-1 tvg-name="足球" tvg-chno="640",足球
-rtp://239.77.1.235:5146
-#EXTINF:-1 tvg-name="车迷" tvg-chno="641",车迷
-rtp://239.253.43.41:5146
-#EXTINF:-1 tvg-name="车迷" tvg-chno="642",车迷
-rtp://239.77.1.203:5146
-#EXTINF:-1 tvg-id="422706994" tvg-name="金鹰卡通" tvg-chno="643",金鹰卡通
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="广东电信数字",金鹰卡通
 rtp://239.77.0.164:5146
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-chno="644",金鹰卡通
-rtp://239.77.0.80:5146
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-chno="645",金鹰卡通
-rtp://239.77.1.52:5146
+#EXTINF:-1 tvg-name="哈哈炫动" group-title="广东电信数字",哈哈炫动
+rtp://239.77.0.81:5146
+#EXTINF:-1 tvg-name="优漫卡通" group-title="广东电信数字",优漫卡通
+rtp://239.77.0.222:5146
+#EXTINF:-1 tvg-name="CETV-1" group-title="广东电信数字",CETV-1
+rtp://239.77.0.200:5146
+#EXTINF:-1 tvg-name="CETV-1" group-title="广东电信数字",CETV-1
+rtp://239.77.1.222:5146
+#EXTINF:-1 tvg-name="CETV2" group-title="广东电信数字",CETV2
+rtp://239.77.0.28:5146
+#EXTINF:-1 tvg-name="CETV4" group-title="广东电信数字",CETV4
+rtp://239.253.43.114:5146
+#EXTINF:-1 tvg-name="CETV-4" group-title="广东电信数字",CETV-4
+rtp://239.253.43.40:5146
+#EXTINF:-1 tvg-name="早期教育" group-title="广东电信数字",早期教育
+rtp://239.77.1.122:5146
+#EXTINF:-1 tvg-name="早期教育" group-title="广东电信数字",早期教育
+rtp://239.77.1.114:5146
+#EXTINF:-1 tvg-name="早期教育" group-title="广东电信数字",早期教育
+rtp://239.77.0.180:5146
+#EXTINF:-1 tvg-name="山东教育" group-title="广东电信数字",山东教育
+rtp://239.77.0.83:5146
+#EXTINF:-1 tvg-name="山东教育" group-title="广东电信数字",山东教育卫视
+rtp://239.77.1.35:5146
+#EXTINF:-1 tvg-name="财富天下" group-title="广东电信数字",财富天下
+rtp://239.77.0.113:5146
+#EXTINF:-1 tvg-name="中国天气" group-title="广东电信数字",中国天气
+rtp://239.77.1.2:5146
+#EXTINF:-1 tvg-name="茶" group-title="广东电信数字",茶
+rtp://239.77.0.15:5146
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="广东电信数字",快乐垂钓
+rtp://239.77.0.145:5146
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="广东电信数字",金鹰纪实
+rtp://239.77.1.217:5146
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="广东电信数字",金鹰纪实
+rtp://239.77.0.160:5146
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="广东电信数字",金鹰纪实
+rtp://239.77.0.162:5146
+#EXTINF:-1 tvg-name="环球奇观" group-title="广东电信数字",环球奇观
+rtp://239.253.43.126:5146
+#EXTINF:-1 tvg-name="环球奇观" group-title="广东电信数字",环球奇观
+rtp://239.77.1.198:5146
+#EXTINF:-1 tvg-name="书画" group-title="广东电信数字",书画频道
+rtp://239.77.1.115:5146
+#EXTINF:-1 tvg-name="求索纪录" group-title="广东电信数字",求索纪录
+rtp://239.77.0.21:5146
+#EXTINF:-1 tvg-name="国学" group-title="广东电信数字",国学
+rtp://239.77.0.226:5146
+#EXTINF:-1 tvg-name="国学" group-title="广东电信数字",国学频道
+rtp://239.77.1.105:5146
+#EXTINF:-1 tvg-name="汽摩" group-title="广东电信数字",汽摩
+rtp://239.77.0.209:5146
+#EXTINF:-1 tvg-name="汽摩" group-title="广东电信数字",汽摩
+rtp://239.77.1.205:5146
+#EXTINF:-1 tvg-name="天元围棋" group-title="广东电信数字",天元围棋
+rtp://239.253.43.98:5146
+
+#EXTINF:-1 tvg-name="IPTV1" group-title="广东电信IPTV频道",IPTV1
+rtp://239.77.1.7:5146
+#EXTINF:-1 tvg-name="IPTV2" group-title="广东电信IPTV频道",IPTV2
+rtp://239.77.1.8:5146
+#EXTINF:-1 tvg-name="IPTV爱综艺" group-title="广东电信IPTV频道",爱综艺
+rtp://239.77.0.107:5146
+#EXTINF:-1 tvg-name="IPTV3" group-title="广东电信IPTV频道",IPTV3
+rtp://239.77.1.9:5146
+#EXTINF:-1 tvg-name="IPTV4" group-title="广东电信IPTV频道",IPTV4
+rtp://239.77.1.10:5146
+#EXTINF:-1 tvg-name="IPTV爱体育" group-title="广东电信IPTV频道",爱体育
+rtp://239.77.0.108:5146
+#EXTINF:-1 tvg-name="IPTV爱体育" group-title="广东电信IPTV频道",爱体育
+rtp://239.77.1.116:5146
+#EXTINF:-1 tvg-name="IPTV爱体育" group-title="广东电信IPTV频道",爱体育
+rtp://239.77.0.176:5146
+#EXTINF:-1 tvg-name="IPTV爱电影" group-title="广东电信IPTV频道",爱电影
+rtp://239.77.0.103:5146
+#EXTINF:-1 tvg-name="IPTV爱电影" group-title="广东电信IPTV频道",爱电影
+rtp://239.77.1.138:5146
+#EXTINF:-1 tvg-name="IPTV爱大剧" group-title="广东电信IPTV频道",爱大剧
+rtp://239.77.0.105:5146
+#EXTINF:-1 tvg-name="IPTV爱大剧" group-title="广东电信IPTV频道",爱大剧
+rtp://239.77.1.82:5146
+#EXTINF:-1 tvg-name="IPTV谍战剧场" group-title="广东电信IPTV频道",IPTV谍战剧场
+rtp://239.77.0.99:5146
+#EXTINF:-1 tvg-name="IPTV谍战剧场" group-title="广东电信IPTV频道",IPTV谍战剧场
+rtp://239.77.1.83:5146
+#EXTINF:-1 tvg-name="IPTV相声小品" group-title="广东电信IPTV频道",IPTV相声小品
+rtp://239.77.0.100:5146
+#EXTINF:-1 tvg-name="IPTV相声小品" group-title="广东电信IPTV频道",IPTV相声小品
+rtp://239.77.1.84:5146
+#EXTINF:-1 tvg-name="IPTV野外" group-title="广东电信IPTV频道",IPTV野外
+rtp://239.77.0.101:5146
+#EXTINF:-1 tvg-name="IPTV野外" group-title="广东电信IPTV频道",IPTV野外
+rtp://239.77.1.85:5146
+#EXTINF:-1 tvg-name="IPTV法治" group-title="广东电信IPTV频道",IPTV法治
+rtp://239.77.0.102:5146
+#EXTINF:-1 tvg-name="IPTV法治" group-title="广东电信IPTV频道",IPTV法治
+rtp://239.77.1.86:5146
+#EXTINF:-1 tvg-name="IPTV魅力时尚" group-title="广东电信IPTV频道",魅力时尚
+rtp://239.77.0.110:5146
+#EXTINF:-1 tvg-name="IPTV魅力时尚" group-title="广东电信IPTV频道",IPTV魅力时尚
+rtp://239.77.1.88:5146
+#EXTINF:-1 tvg-name="IPTV经典电影" group-title="广东电信IPTV频道",经典电影
+rtp://239.77.0.104:5146
+#EXTINF:-1 tvg-name="IPTV经典电影" group-title="广东电信IPTV频道",IPTV经典电影
+rtp://239.77.1.89:5146
+#EXTINF:-1 tvg-name="IPTV热播剧场" group-title="广东电信IPTV频道",热播剧场
+rtp://239.77.0.106:5146
+#EXTINF:-1 tvg-name="IPTV热播剧场" group-title="广东电信IPTV频道",IPTV热播剧场
+rtp://239.77.1.90:5146
+#EXTINF:-1 tvg-name="IPTV少儿动画" group-title="广东电信IPTV频道",少儿动画
+rtp://239.77.0.109:5146
+#EXTINF:-1 tvg-name="IPTV少儿动画" group-title="广东电信IPTV频道",IPTV少儿动画
+rtp://239.77.1.91:5146
+#EXTINF:-1 tvg-name="IPTV收视指南" group-title="广东电信IPTV频道",收视指南
+rtp://239.77.0.111:5146
